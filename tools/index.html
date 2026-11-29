@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Personal tools · Handcrank</title>
+<meta name="description" content="Offline preparedness field guide that adapts to your state.">
+<meta name="theme-color" content="#131211">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Handcrank">
+<link rel="apple-touch-startup-image" href="../splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<script>try{var t=localStorage.getItem("ir-theme");if(t)document.documentElement.dataset.theme=t;if(t==="light")document.querySelector('meta[name="theme-color"]').content="#f7f4ef";}catch(e){}</script>
+<link rel="stylesheet" href="../css/app.css">
+<link rel="stylesheet" href="../css/print.css" media="print">
+</head>
+<body data-root="../" data-built="2026-11-29T18:54:24+00:00">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="../" aria-label="Handcrank home"><svg class="ico brand-mark" aria-hidden="true"><use href="../icons/sprite.svg#i-mark"/></svg><span>Handcrank</span></a>
+  <div class="topbar-right">
+    <a class="region-chip mono" id="region-chip" href="../region/" aria-label="Your state (change)" title="Your state">IA</a>
+    <span class="net" id="net" role="status" aria-live="polite">ONLINE</span>
+    <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><svg class="ico i-sun" aria-hidden="true"><use href="../icons/sprite.svg#i-sun"/></svg><svg class="ico i-moon" aria-hidden="true"><use href="../icons/sprite.svg#i-moon"/></svg></button>
+  </div>
+</header>
+<main id="main" class="wrap">
+<h1>Personal tools</h1>
+<p class="lead">Everything you enter here is saved <strong>only on this device</strong>. It is never sent anywhere. Use an encrypted backup to move it to another phone.</p>
+
+<nav class="tool-tabs" role="tablist" aria-label="Tools">
+  <a role="tab" href="#ready" data-tab="ready">Checklist</a>
+  <a role="tab" href="#household" data-tab="household">Household</a>
+  <a role="tab" href="#gobag" data-tab="gobag">Go-bag</a>
+  <a role="tab" href="#pantry" data-tab="pantry">Pantry</a>
+  <a role="tab" href="#plan" data-tab="plan">Family plan</a>
+  <a role="tab" href="#fuel" data-tab="fuel">Fuel</a>
+  <a role="tab" href="#backup" data-tab="backup">Backup</a>
+</nav>
+
+<div class="panel alert-strip" id="exp-strip" hidden></div>
+
+<!-- Readiness checklist -->
+<section class="tool" id="tab-ready" role="tabpanel" aria-label="Readiness checklist">
+  <div class="score panel">
+    <div class="score-num mono"><span id="score-pct">0</span>%</div>
+    <div class="score-side">
+      <div class="mono score-label" id="score-label">NOT STARTED</div>
+      <div class="bar"><span id="score-bar"></span></div>
+      <div class="small dim mono" id="score-count"></div>
+    </div>
+  </div>
+  <p class="small dim" id="hh-hint">Tell the app about your home on the <a href="#household">Household</a> tab to add items for hens, a garden, rain barrels, your stove and where you live.</p>
+  <div class="phase" data-ready-group>
+    <h2 class="phase-before">Water</h2>
+    <ul>
+      <li><label><input type="checkbox" data-ready="water-14d"> <span>At least 14 gallons of water stored per person (2 weeks) <a href="../t/water-storage/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="water-treat"> <span>Unscented bleach bought within the last year (or sealed calcium hypochlorite for long-term storage), and you know the dose <a href="../t/disinfect-water-bleach/" class="small">How</a></span></label></li>
+    </ul>
+  </div>
+  <div class="phase" data-ready-group>
+    <h2 class="phase-before">Food</h2>
+    <ul>
+      <li><label><input type="checkbox" data-ready="food-14d"> <span>Two weeks of food that needs no cooking or refrigeration <a href="../t/food-storage/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="food-opener"> <span>Manual can opener and a way to cook without power</span></label></li>
+      <li><label><input type="checkbox" data-ready="food-thermo"> <span>Appliance thermometers in the fridge and freezer <a href="../t/fridge-outage/" class="small">How</a></span></label></li>
+    </ul>
+  </div>
+  <div class="phase" data-ready-group>
+    <h2 class="phase-before">Medical</h2>
+    <ul>
+      <li><label><input type="checkbox" data-ready="med-kit"> <span>First-aid kit at home and in each vehicle</span></label></li>
+      <li><label><input type="checkbox" data-ready="med-rx"> <span>Two-week supply of every prescription, and a written medicine list <a href="../t/medicine-shelf-life/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="med-tq"> <span>A commercial tourniquet, and someone in the house trained to use it <a href="../t/stop-bleeding/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="med-cpr"> <span>At least one adult trained in CPR <a href="../t/hands-only-cpr/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="med-san"> <span>Bucket toilet supplies: bucket, heavy bags, cat litter <a href="../t/sanitation-hygiene/" class="small">How</a></span></label></li>
+    </ul>
+  </div>
+  <div class="phase" data-ready-group>
+    <h2 class="phase-before">Power and heat</h2>
+    <ul>
+      <li><label><input type="checkbox" data-ready="pwr-lights"> <span>Flashlights or headlamps for everyone, with spare batteries</span></label></li>
+      <li><label><input type="checkbox" data-ready="pwr-alarms"> <span>Working smoke alarms and carbon monoxide alarms on every level <a href="../t/carbon-monoxide/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="pwr-heat"> <span>A safe backup way to stay warm in a winter outage <a href="../t/alternative-heat/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="pwr-bank"> <span>Power banks charged to keep phones and radios running <a href="../t/batteries/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="pwr-gen"> <span>If you have a generator: heavy-duty cords or a transfer switch, never a backfeed cord <a href="../t/generator-safety/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="pwr-shutoff"> <span>You know where the main water shut-off valve is <a href="../t/frozen-pipes/" class="small">How</a></span></label></li>
+    </ul>
+  </div>
+  <div class="phase" data-ready-group>
+    <h2 class="phase-before">Comms and alerts</h2>
+    <ul>
+      <li><label><input type="checkbox" data-ready="com-nwr"> <span>NOAA weather radio programmed with your county&#39;s SAME code <a href="../t/noaa-weather-radio/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="com-radio"> <span>Battery or hand-crank AM/FM radio</span></label></li>
+      <li><label><input type="checkbox" data-ready="com-plan"> <span>Family signal plan written down, with an out-of-area contact <a href="../t/signal-plan/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="com-walkie"> <span>Two-way radios (FRS or GMRS) with an agreed channel <a href="../t/frs-gmrs/" class="small">How</a></span></label></li>
+    </ul>
+  </div>
+  <div class="phase" data-ready-group>
+    <h2 class="phase-before">Plans and gear</h2>
+    <ul>
+      <li><label><input type="checkbox" data-ready="plan-shelter"> <span>Everyone knows the tornado shelter spot at home <a href="../states/ia/t/tornado/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="plan-meet"> <span>Meeting places picked: near home, in the neighborhood, out of town</span></label></li>
+      <li><label><input type="checkbox" data-ready="plan-gobag"> <span>A packed go-bag for each person and pet</span></label></li>
+      <li><label><input type="checkbox" data-ready="plan-fire"> <span>Two ways to start a fire, plus tinder that works wet <a href="../t/fire-building/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="plan-tarp"> <span>A tarp, 50 feet of cord, and someone who can tie a bowline and a taut-line hitch <a href="../t/knots/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="plan-whistle"> <span>A whistle and a signal mirror in each go-bag <a href="../t/signaling/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="plan-drill"> <span>A practice drill done in the last month <a href="../t/practice-drills/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="plan-triggers"> <span>Written triggers: what each kind of warning means you do, right away <a href="../t/warning-response/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="plan-maps"> <span>Paper road maps and a compass, and someone who can use them <a href="../t/map-reading/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="plan-car"> <span>Winter kit in each vehicle, and the gas tank kept half full <a href="../t/vehicle-kit/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="plan-flood"> <span>You know whether your home is in a flood zone <a href="../states/ia/t/flood/" class="small">How</a></span></label></li>
+    </ul>
+  </div>
+  <div class="phase" data-ready-group>
+    <h2 class="phase-before">Documents and money</h2>
+    <ul>
+      <li><label><input type="checkbox" data-ready="doc-copies"> <span>Copies of IDs, insurance, deeds and medical records in a waterproof bag <a href="../t/protecting-savings/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="doc-flood"> <span>Insurance reviewed this year, including whether you need flood coverage <a href="../t/protecting-savings/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="doc-cash"> <span>Cash in small bills for when card readers are down <a href="../t/cash-and-barter/" class="small">How</a></span></label></li>
+    </ul>
+  </div>
+  <div class="phase" data-ready-group>
+    <h2 class="phase-before">Community</h2>
+    <ul>
+      <li><label><input type="checkbox" data-ready="com-neighbors"> <span>You know at least two neighbors and who may need help <a href="../t/neighborhood-plan/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="com-skills"> <span>A skills and resources list for your household and nearby neighbors <a href="../t/skills-inventory/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="com-locks"> <span>Deadbolts with long strike-plate screws on every outside door <a href="../t/home-security/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="com-em"> <span>You know how to reach your county emergency management and 211 <a href="../states/ia/t/iowa-emergency-contacts/" class="small">How</a></span></label></li>
+      <li><label><input type="checkbox" data-ready="com-alert"> <span>Signed up for Alert Iowa for your county <a href="../states/ia/t/iowa-emergency-contacts/" class="small">How</a></span></label></li>
+    </ul>
+  </div>
+  <div class="phase" data-ready-group>
+    <h2 class="phase-before">Your household</h2>
+    <ul>
+      <li data-when="hens" hidden><label><input type="checkbox" data-ready="hh-hen-feed"> <span>A month of layer feed in metal cans with tight lids, used oldest bag first <a href="../t/backyard-flock/" class="small">How</a></span></label></li>
+      <li data-when="hens" hidden><label><input type="checkbox" data-ready="hh-hen-water"> <span>A spare waterer, and a way to keep the flock&#39;s water from freezing without power <a href="../t/backyard-flock/" class="small">How</a></span></label></li>
+      <li data-when="hens" hidden><label><input type="checkbox" data-ready="hh-hen-predator"> <span>Coop and run sealed with 1/2-inch hardware cloth and two-step latches <a href="../t/backyard-flock/" class="small">How</a></span></label></li>
+      <li data-when="hens" hidden><label><input type="checkbox" data-ready="hh-hen-bio"> <span>Flock kept away from wild birds, and the USDA sick bird hotline saved: 1-866-536-7593 <a href="../t/backyard-flock/" class="small">How</a></span></label></li>
+      <li data-when="hens" hidden><label><input type="checkbox" data-ready="hh-hen-eggs"> <span>A plan to put spring and summer eggs by for winter <a href="../t/preserving-eggs/" class="small">How</a></span></label></li>
+      <li data-when="garden" hidden><label><input type="checkbox" data-ready="hh-gdn-soil"> <span>Garden soil tested for lead, or food grown in raised beds of clean soil <a href="../t/urban-garden/" class="small">How</a></span></label></li>
+      <li data-when="garden" hidden><label><input type="checkbox" data-ready="hh-gdn-seed"> <span>Two years of open-pollinated seed for your main crops, stored cool and dry <a href="../t/seed-saving/" class="small">How</a></span></label></li>
+      <li data-when="garden" hidden><label><input type="checkbox" data-ready="hh-gdn-calories"> <span>Calorie crops in the plan: potatoes, winter squash or dry beans <a href="../t/urban-garden/" class="small">How</a></span></label></li>
+      <li data-when="garden" hidden><label><input type="checkbox" data-ready="hh-gdn-frost"> <span>Row cover and hoops on hand to protect crops from frost <a href="../t/urban-garden/" class="small">How</a></span></label></li>
+      <li data-when="rain" hidden><label><input type="checkbox" data-ready="hh-rain-setup"> <span>Rain barrels with tight lids, screened inlets and a first-flush diverter <a href="../t/rainwater-harvesting/" class="small">How</a></span></label></li>
+      <li data-when="rain" hidden><label><input type="checkbox" data-ready="hh-rain-treat"> <span>A filter plus bleach or a way to boil, so rainwater can be made drinkable <a href="../t/rainwater-harvesting/" class="small">How</a></span></label></li>
+      <li data-when="rain" hidden><label><input type="checkbox" data-ready="hh-rain-winter"> <span>Barrels drained and disconnected before hard freezes <a href="../t/rainwater-harvesting/" class="small">How</a></span></label></li>
+      <li data-when="gas" hidden><label><input type="checkbox" data-ready="hh-gas-light"> <span>Everyone who cooks can light the stovetop by hand, and long matches are in the kitchen <a href="../t/cooking-without-power/" class="small">How</a></span></label></li>
+      <li data-when="gas" hidden><label><input type="checkbox" data-ready="hh-gas-meter"> <span>You know where the gas meter shut-off is, with a wrench kept next to it <a href="../t/cooking-without-power/" class="small">How</a></span></label></li>
+      <li data-when="gas" hidden><label><input type="checkbox" data-ready="hh-gas-backup"> <span>A backup way to cook outdoors with two weeks of fuel, in case the gas stops too <a href="../t/cooking-without-power/" class="small">How</a></span></label></li>
+      <li data-when="electric" hidden><label><input type="checkbox" data-ready="hh-elec-stove"> <span>A backup stove for outdoors with two weeks of fuel, since an electric range stops in an outage <a href="../t/cooking-without-power/" class="small">How</a></span></label></li>
+      <li data-when="city" hidden><label><input type="checkbox" data-ready="hh-city-dark"> <span>Blackout curtains or heavy blankets for the rooms you use at night in an outage <a href="../t/city-neighborhood/" class="small">How</a></span></label></li>
+      <li data-when="city" hidden><label><input type="checkbox" data-ready="hh-city-routes"> <span>Two routes out of the city that avoid main roads and bridges, and a place to go <a href="../t/city-neighborhood/" class="small">How</a></span></label></li>
+      <li data-when="city" hidden><label><input type="checkbox" data-ready="hh-city-quiet"> <span>Supplies kept out of sight from the street, and the household agrees not to talk about them <a href="../t/city-neighborhood/" class="small">How</a></span></label></li>
+      <li data-when="well" hidden><label><input type="checkbox" data-ready="hh-well-power"> <span>A way to run the well pump in an outage, or enough stored water to cover it <a href="../t/water-storage/" class="small">How</a></span></label></li>
+      <li data-when="solar" hidden><label><input type="checkbox" data-ready="hh-solar-off"> <span>You know whether your solar keeps working when the grid is down (most grid-tied systems shut off) <a href="../t/solar-basics/" class="small">How</a></span></label></li>
+    </ul>
+  </div>
+</section>
+
+<!-- My household -->
+<section class="tool" id="tab-household" role="tabpanel" aria-label="My household" hidden>
+  <p class="small">Describe your home and the app fits itself to it: extra checklist items, guides on the home page, and numbers for your flock and rain barrels. This stays on this device and is included in your encrypted backup.</p>
+  <form id="hh-form" autocomplete="off">
+    <fieldset class="panel">
+      <legend>WHERE YOU LIVE</legend>
+      <label>Setting
+        <select name="setting"><option value="">Not set</option><option value="city">City neighborhood</option><option value="suburb">Suburb or small town</option><option value="rural">Rural or acreage</option></select>
+      </label>
+      <label>Household water
+        <select name="water"><option value="">Not set</option><option value="city">City water</option><option value="well">Private well</option></select>
+      </label>
+    </fieldset>
+    <fieldset class="panel">
+      <legend>COOKING AND POWER</legend>
+      <label>Kitchen stove
+        <select name="stove"><option value="">Not set</option><option value="gas">Natural gas</option><option value="propane">Propane</option><option value="electric">Electric or induction</option><option value="wood">Wood</option></select>
+      </label>
+      <div class="doc-row"><label><input type="checkbox" name="generator"> A generator</label></div>
+      <div class="doc-row"><label><input type="checkbox" name="solar"> Solar panels</label></div>
+    </fieldset>
+    <fieldset class="panel">
+      <legend>FOOD AND WATER YOU PRODUCE</legend>
+      <label>Laying hens <input name="hens" type="number" min="0" max="500" step="1" inputmode="numeric" placeholder="0"></label>
+      <label>Chicken feed on hand (pounds) <input name="feedLb" type="number" min="0" max="10000" step="1" inputmode="numeric" placeholder="e.g. 50"></label>
+      <div class="doc-row"><label><input type="checkbox" name="garden"> A food garden</label></div>
+      <label>Rain barrel storage (gallons) <input name="rainGal" type="number" min="0" max="100000" step="1" inputmode="numeric" placeholder="e.g. 110"></label>
+      <label>Roof area draining to your barrels (square feet, footprint) <input name="roofSqft" type="number" min="0" max="100000" step="10" inputmode="numeric" placeholder="e.g. 400"></label>
+    </fieldset>
+  </form>
+  <dl class="stats mono" id="hh-stats"></dl>
+  <p class="mono small dim" id="hh-saved" role="status" aria-live="polite"></p>
+  <div id="hh-guides"></div>
+  <script type="application/json" id="household-rules">[{"label": "Your flock", "topics": [{"key": "backyard-flock", "summary": "Laying hens turn scraps and bugs into eggs when stores run short, but only if you can keep them fed, watered, warm, safe from predators and healthy. Plan feed, water and winter care before you need them.", "title": "Keeping a backyard flock through a crisis", "url": "t/backyard-flock/"}, {"key": "preserving-eggs", "summary": "Hens lay most in spring and summer and little in winter. Freezing is the safest way to save a surplus. Water glassing in lime is a traditional method that is not lab tested, so use only perfect eggs and cook them well.", "title": "Preserving eggs without a fridge", "url": "t/preserving-eggs/"}], "when": "hens"}, {"label": "Your garden", "topics": [{"key": "urban-garden", "summary": "A small yard will not replace the grocery store, but planted for calories and nutrition, extended into spring and fall, and kept from seed you save, it can stretch your stored food through a long crisis. Test city soil for lead first.", "title": "Growing food in a city yard", "url": "t/urban-garden/"}, {"key": "seed-saving", "summary": "Save seed from open-pollinated beans, peas, lettuce, tomatoes and peppers. Dry it well and store it cool and dry, and you can replant every year without a store.", "title": "Saving seeds", "url": "t/seed-saving/"}, {"key": "home-canning-safety", "summary": "Low-acid foods must be pressure canned. Use tested recipes and adjust for altitude, because botulism is invisible and deadly.", "title": "Home canning safety", "url": "t/home-canning-safety/"}], "when": "garden"}, {"label": "Your rain barrels", "topics": [{"key": "rainwater-harvesting", "summary": "A roof sheds about 600 gallons for every inch of rain on 1,000 square feet. Rainwater is great for gardens, hens, flushing and washing. To drink it, filter it and then boil or disinfect it, because roofs carry bird droppings and chemicals.", "title": "Collecting and using rainwater", "url": "t/rainwater-harvesting/"}, {"key": "disinfect-water-bleach", "summary": "Plain, unscented household bleach, or dry pool shock (calcium hypochlorite) that keeps for years, makes clear water safe to drink in 30 minutes when you cannot boil it.", "title": "Disinfecting water with bleach", "url": "t/disinfect-water-bleach/"}], "when": "rain"}, {"label": "Your gas stove", "topics": [{"key": "cooking-without-power", "summary": "Most gas stovetops still work in a power outage if you light the burner with a match. Gas ovens usually do not. Never use a stove or oven to heat the house, and keep backup cooking that works if the gas stops too.", "title": "Cooking when the power is out", "url": "t/cooking-without-power/"}, {"key": "carbon-monoxide", "summary": "CO is invisible and odorless and kills people every Iowa winter and every outage. Run generators and grills outside only, and have working CO alarms.", "title": "Carbon monoxide safety", "url": "t/carbon-monoxide/"}], "when": "gas"}, {"label": "Your electric stove", "topics": [{"key": "cooking-without-power", "summary": "Most gas stovetops still work in a power outage if you light the burner with a match. Gas ovens usually do not. Never use a stove or oven to heat the house, and keep backup cooking that works if the gas stops too.", "title": "Cooking when the power is out", "url": "t/cooking-without-power/"}, {"key": "fridge-outage", "summary": "Keep the doors shut. A closed fridge stays safe about 4 hours, a full freezer about 48. When in doubt, throw it out.", "title": "Keeping food safe when the power goes out", "url": "t/fridge-outage/"}], "when": "electric"}, {"label": "Your neighborhood", "topics": [{"key": "city-neighborhood", "summary": "City households have close neighbors, more services and more people competing for the same water, food and fuel. Stay quiet about what you have, generous with what you can share, and organized with the people on your block.", "title": "Riding out a crisis in a city neighborhood", "url": "t/city-neighborhood/"}, {"key": "neighborhood-plan", "summary": "Neighbors are the first responders in any disaster. Meet, map who needs help and who has what, and agree on how you will check on each other.", "title": "Neighborhood plan", "url": "t/neighborhood-plan/"}, {"key": "home-security", "summary": "Most break-ins are crimes of opportunity. Strong doors, good lighting, quiet habits and watchful neighbors stop most of them, in good times and bad.", "title": "Home security", "url": "t/home-security/"}], "when": "city"}, {"label": "Living rural", "topics": [{"key": "neighborhood-plan", "summary": "Neighbors are the first responders in any disaster. Meet, map who needs help and who has what, and agree on how you will check on each other.", "title": "Neighborhood plan", "url": "t/neighborhood-plan/"}, {"key": "fuel-storage", "summary": "Store gasoline in approved containers outside the house, add stabilizer, and rotate it. Never store fuel in a basement or near a flame or furnace.", "title": "Storing fuel safely", "url": "t/fuel-storage/"}, {"key": "finding-water", "summary": "Your home already holds safe water in the water heater, pipes and ice. Outdoor water must always be treated.", "title": "Finding water in an emergency", "url": "t/finding-water/"}], "when": "rural"}, {"label": "Your well", "topics": [{"key": "generator-safety", "summary": "Run generators outdoors, 20+ feet from the house. Never plug one into a wall outlet. Backfeeding can kill line workers and neighbors.", "title": "Generator safety and backfeed", "url": "t/generator-safety/"}, {"key": "water-storage", "summary": "Store at least 1 gallon per person per day, enough for 2 weeks at home, in clean food-grade containers.", "title": "Storing water at home", "url": "t/water-storage/"}], "when": "well"}, {"label": "Your generator", "topics": [{"key": "generator-safety", "summary": "Run generators outdoors, 20+ feet from the house. Never plug one into a wall outlet. Backfeeding can kill line workers and neighbors.", "title": "Generator safety and backfeed", "url": "t/generator-safety/"}, {"key": "fuel-storage", "summary": "Store gasoline in approved containers outside the house, add stabilizer, and rotate it. Never store fuel in a basement or near a flame or furnace.", "title": "Storing fuel safely", "url": "t/fuel-storage/"}], "when": "generator"}, {"label": "Your solar", "topics": [{"key": "solar-basics", "summary": "Most rooftop solar shuts off in a blackout unless it has a battery. A small portable panel can keep phones, radios and lights charged.", "title": "Solar power basics for outages", "url": "t/solar-basics/"}, {"key": "batteries", "summary": "Small batteries keep phones, radios and lights running through most outages. Know how to size them, store them and avoid lithium fires.", "title": "Batteries, power banks and power stations", "url": "t/batteries/"}], "when": "solar"}]</script>
+</section>
+
+<!-- Go-bag -->
+<section class="tool" id="tab-gobag" role="tabpanel" aria-label="Go-bag" hidden>
+  <p class="small">A go-bag holds what each person needs for 3 days away from home. Tick items as you pack them, and add expiry dates for food, water, batteries and medicine.</p>
+  <form class="add-row" id="gobag-form" autocomplete="off">
+    <label class="sr" for="gb-name">Item</label><input id="gb-name" name="name" placeholder="Item" required>
+    <label class="sr" for="gb-qty">Quantity</label><input id="gb-qty" name="qty" placeholder="Qty" inputmode="numeric" size="3">
+    <label class="sr" for="gb-who">Whose bag</label><input id="gb-who" name="who" placeholder="Whose bag" size="8">
+    <label class="sr" for="gb-exp">Expires</label><input id="gb-exp" name="exp" type="date" title="Expires (optional)">
+    <button type="submit" class="btn btn-primary">Add</button>
+  </form>
+  <p class="small"><button type="button" class="btn" id="gobag-starter">Add the recommended starter list</button></p>
+  <p class="mono small dim" id="gobag-count"></p>
+  <ul class="inv" id="gobag-list"></ul>
+</section>
+
+<!-- Pantry -->
+<section class="tool" id="tab-pantry" role="tabpanel" aria-label="Pantry" hidden>
+  <div class="panel">
+    <label for="people">People in your household (including you)</label>
+    <input id="people" type="number" min="1" max="30" value="1" inputmode="numeric" class="num">
+    <dl class="stats mono" id="pantry-stats"></dl>
+  </div>
+  <p class="scan-row"><button type="button" class="btn" id="pantry-scan"><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-scan"/></svg>Scan a barcode</button>
+    <span class="small dim">Scan to fill in the name. Scan something you already have to add one more. When online, only the barcode number is sent to the free <a href="https://world.openfoodfacts.org">Open Food Facts</a> database to look up the name.</span></p>
+  <p class="mono small" id="pantry-scan-msg" role="status" hidden></p>
+  <form class="add-row" id="pantry-form" autocomplete="off">
+    <input type="hidden" id="pt-code" name="code">
+    <label class="sr" for="pt-name">Item</label><input id="pt-name" name="name" placeholder="Item (e.g. canned beans)" required>
+    <label class="sr" for="pt-qty">Quantity</label><input id="pt-qty" name="qty" placeholder="Qty" inputmode="decimal" size="4">
+    <label class="sr" for="pt-unit">Unit</label>
+    <select id="pt-unit" name="unit"><option>cans</option><option>lb</option><option value="gal">gal water</option><option>jars</option><option>boxes</option><option>bags</option><option>items</option></select>
+    <label class="sr" for="pt-exp">Use by</label><input id="pt-exp" name="exp" type="date" title="Use-by date">
+    <button type="submit" class="btn btn-primary">Add</button>
+  </form>
+  <p class="small dim">Sorted by use-by date. <span class="amber">Amber</span> means within 30 days; <span class="red">red</span> means past the date.</p>
+  <ul class="inv" id="pantry-list"></ul>
+</section>
+
+<!-- Family plan -->
+<section class="tool" id="tab-plan" role="tabpanel" aria-label="Family emergency plan" hidden>
+  <p class="small">Fill this in together, then print a copy for each person and keep one in every go-bag. See <a href="../t/signal-plan/">Making a family signal plan</a>.</p>
+  <form id="plan-form" autocomplete="off">
+    <fieldset class="panel">
+      <legend>HOUSEHOLD</legend>
+      <div id="members"></div>
+      <button type="button" class="btn" id="add-member"><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-plus"/></svg>Add a person</button>
+    </fieldset>
+    <fieldset class="panel">
+      <legend>OUT-OF-AREA CONTACT</legend>
+      <label>Name <input name="contact_name"></label>
+      <label>Phone <input name="contact_phone" type="tel"></label>
+    </fieldset>
+    <fieldset class="panel">
+      <legend>MEETING PLACES</legend>
+      <label>Right outside home <input name="meet_home" placeholder="e.g. the mailbox"></label>
+      <label>In the neighborhood <input name="meet_near" placeholder="e.g. the church on 5th St"></label>
+      <label>Out of town <input name="meet_far" placeholder="e.g. Grandma's house, Ames"></label>
+    </fieldset>
+    <fieldset class="panel">
+      <legend>RADIO AND CHECK-INS</legend>
+      <label>Primary channel <input name="radio_primary" placeholder="e.g. GMRS 18, code 12"></label>
+      <label>Backup channel <input name="radio_backup" placeholder="e.g. FRS 3, code 12"></label>
+      <label>Check-in times <input name="radio_times" placeholder="e.g. 5 min before and after each hour"></label>
+    </fieldset>
+    <fieldset class="panel">
+      <legend>IMPORTANT DOCUMENTS</legend>
+      <p class="small dim">Tick what you have copies of, and note where they are.</p>
+      <div id="docs"></div>
+    </fieldset>
+    <fieldset class="panel">
+      <legend>NOTES</legend>
+      <label class="sr" for="plan-notes">Notes</label>
+      <textarea id="plan-notes" name="notes" rows="4" placeholder="Pets, utility shut-offs, school plans, anything else"></textarea>
+    </fieldset>
+  </form>
+  <p class="mono small dim" id="plan-saved" role="status" aria-live="polite"></p>
+  <button type="button" class="btn btn-primary" id="plan-print"><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-print"/></svg>Print the family plan</button>
+</section>
+
+<!-- Fuel and range -->
+<section class="tool" id="tab-fuel" role="tabpanel" aria-label="Fuel and range calculator" hidden>
+  <p class="small">How far your fuel will take you, and whether it covers a trip with a safety reserve. Use your car's real mileage from a fill-up, not the sticker. See <a href="../t/fuel-transfer-range/">Moving fuel and stretching your range</a>.</p>
+  <form id="fuel-form" autocomplete="off">
+    <fieldset class="panel">
+      <legend>VEHICLE</legend>
+      <label>Real highway miles per gallon <input name="mpg" type="number" min="1" max="150" step="0.1" inputmode="decimal" placeholder="e.g. 24"></label>
+      <label>Tank size (gallons) <input name="tank" type="number" min="1" max="200" step="0.1" inputmode="decimal" placeholder="e.g. 15"></label>
+      <label>Fuel in the tank now
+        <select name="level"><option value="1">Full</option><option value="0.75">Three quarters</option><option value="0.5" selected>Half</option><option value="0.25">Quarter</option><option value="0.1">Near empty</option></select>
+      </label>
+      <label>Extra fuel in cans you'd bring (gallons) <input name="cans" type="number" min="0" max="500" step="0.5" inputmode="decimal" placeholder="0"></label>
+      <label>Conditions
+        <select name="cond">
+          <option value="1">Normal</option>
+          <option value="0.85">Loaded, winter, or headwind (about 15% worse)</option>
+          <option value="0.7">Towing, roof load, or snow and detours (about 30% worse)</option>
+          <option value="1.15">Gentle driving at 55 mph or less (about 15% better)</option>
+        </select>
+      </label>
+    </fieldset>
+    <fieldset class="panel">
+      <legend>TRIP</legend>
+      <label>Distance to your destination (miles, by road) <input name="trip" type="number" min="0" max="5000" step="1" inputmode="numeric" placeholder="e.g. 120"></label>
+      <label>Reserve to keep on arrival (miles) <input name="reserve" type="number" min="0" max="500" step="5" inputmode="numeric" value="50"></label>
+    </fieldset>
+    <fieldset class="panel">
+      <legend>STRANDED OR SHELTERING IN THE CAR</legend>
+      <label>Engine running for heat (minutes per hour) <input name="idleMin" type="number" min="0" max="60" step="1" inputmode="numeric" value="10"></label>
+      <label>Idle burn (gallons per hour; about 0.3 for a car, 0.5+ for a truck) <input name="idleGph" type="number" min="0.05" max="3" step="0.05" inputmode="decimal" value="0.3"></label>
+    </fieldset>
+  </form>
+  <dl class="stats mono" id="fuel-stats"></dl>
+  <p class="small" id="fuel-verdict" role="status" aria-live="polite"></p>
+</section>
+
+<!-- Backup -->
+<section class="tool" id="tab-backup" role="tabpanel" aria-label="Backup" hidden>
+  <div class="panel">
+    <h2>Export encrypted backup</h2>
+    <p class="small">Saves everything on this page, plus your checklist ticks, to one file locked with a passphrase. Without the passphrase nobody can read it, including you, so write it down somewhere safe.</p>
+    <label>Passphrase (at least 10 characters) <input type="password" id="bk-pass1" autocomplete="new-password" minlength="10"></label>
+    <label>Type it again <input type="password" id="bk-pass2" autocomplete="new-password" minlength="10"></label>
+    <button type="button" class="btn btn-primary" id="bk-export"><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-download"/></svg>Download backup file</button>
+  </div>
+  <div class="panel">
+    <h2>Restore from backup</h2>
+    <p class="small">Replaces the personal data on this device with the backup.</p>
+    <label>Backup file <input type="file" id="bk-file" accept=".irb,application/json"></label>
+    <label>Passphrase <input type="password" id="bk-pass3" autocomplete="current-password"></label>
+    <button type="button" class="btn" id="bk-import"><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-upload"/></svg>Restore</button>
+  </div>
+  <p class="mono" id="bk-msg" role="status" aria-live="polite"></p>
+  <div class="panel danger-zone">
+    <h2>Erase</h2>
+    <p class="small">Deletes all personal data from this device. Make a backup first if you want to keep it.</p>
+    <button type="button" class="btn" id="bk-erase">Erase all personal data</button>
+  </div>
+</section>
+
+<!-- Print-only family plan -->
+<section class="print-only" id="plan-print-area"></section>
+</main>
+<footer class="foot wrap">
+  <p class="disclaimer"><strong>Educational content only.</strong> Not a substitute for professional medical, legal or emergency guidance. Always follow official instructions during an emergency. In danger, call 911.</p>
+  <p class="foot-links"><a href="../about/">About and sources</a> <a href="../glossary/">Glossary</a> <a href="../course/">Training course</a> <a href="../manuals/">Manuals</a> <a href="../library/">Free library</a> <a href="../vehicles/">My vehicles</a> <a href="../offline/">Offline settings</a> <a href="../print/binder/">Print binder</a></p>
+  <p class="build">Build 2026-11-29 18:54 UTC</p>
+</footer>
+<nav class="tabbar" aria-label="Main">
+  <a href="../" ><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-home"/></svg>Home</a>
+  <a href="../search/" ><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-search"/></svg>Search</a>
+  <a href="../course/" ><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-train"/></svg>Train</a>
+  <a href="../map/" ><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-map"/></svg>Map</a>
+  <a href="../tools/" aria-current="page"><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-tools"/></svg>Tools</a>
+  <a href="../status/" ><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-status"/></svg>Status</a>
+</nav>
+<div class="popover" id="term-pop" role="dialog" aria-modal="false" hidden>
+  <div class="popover-head"><strong id="term-pop-title"></strong><button type="button" class="icon-btn" id="term-pop-close" aria-label="Close definition"><svg class="ico" aria-hidden="true"><use href="../icons/sprite.svg#i-close"/></svg></button></div>
+  <p id="term-pop-body"></p>
+  <a href="../glossary/" class="small">Open glossary</a>
+</div>
+<div class="toast" id="update-toast" hidden><span>Update ready.</span> <button type="button" id="update-reload">Reload</button></div>
+<script src="../js/region.js" defer></script>
+<script src="../js/store.js" defer></script>
+<script src="../js/household.js" defer></script>
+<script src="../js/barcode.js" defer></script>
+<script src="../js/tools.js" defer></script>
+<script src="../js/app.js" defer></script>
+</body>
+</html>

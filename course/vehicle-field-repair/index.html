@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Keeping vehicles running · Training course · Handcrank</title>
+<meta name="description" content="Field diagnosis and repair without a shop, protecting vehicles and spare parts from an EMP, and making fuel last when the pumps stop.">
+<meta name="theme-color" content="#131211">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Handcrank">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<script>try{var t=localStorage.getItem("ir-theme");if(t)document.documentElement.dataset.theme=t;if(t==="light")document.querySelector('meta[name="theme-color"]').content="#f7f4ef";}catch(e){}</script>
+<link rel="stylesheet" href="../../css/app.css">
+<link rel="stylesheet" href="../../css/print.css" media="print">
+</head>
+<body data-root="../../" data-built="2026-11-29T18:54:24+00:00">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="../../" aria-label="Handcrank home"><svg class="ico brand-mark" aria-hidden="true"><use href="../../icons/sprite.svg#i-mark"/></svg><span>Handcrank</span></a>
+  <div class="topbar-right">
+    <a class="region-chip mono" id="region-chip" href="../../region/" aria-label="Your state (change)" title="Your state">IA</a>
+    <span class="net" id="net" role="status" aria-live="polite">ONLINE</span>
+    <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><svg class="ico i-sun" aria-hidden="true"><use href="../../icons/sprite.svg#i-sun"/></svg><svg class="ico i-moon" aria-hidden="true"><use href="../../icons/sprite.svg#i-moon"/></svg></button>
+  </div>
+</header>
+<main id="main" class="wrap">
+<div class="page-head">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../../">Home</a><span class="sep" aria-hidden="true">/</span><a href="../../course/">Course</a><span class="sep" aria-hidden="true">/</span><span>Level 4 · Long haul</span>
+  </nav>
+  <div class="topic-actions"><button type="button" class="btn btn-ghost" data-print aria-label="Print or save as PDF"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-print"/></svg><span class="small">Print</span></button></div>
+</div>
+<article class="topic chapter" id="chapter" data-chapter="vehicle-field-repair" data-pass="80" data-quiz-count="9" data-scen-count="2">
+  <header class="topic-head">
+    <p class="kicker">Chapter 4.4 · Rank EXPERT</p>
+    <h1>Keeping vehicles running</h1>
+    <p class="lead">Field diagnosis and repair without a shop, protecting vehicles and spare parts from an EMP, and making fuel last when the pumps stop.</p>
+    <p class="meta"><span class="tag">50 min</span><span class="tag">9 questions</span><span class="tag">2 scenarios</span><span>Reviewed 2026-11-28</span></p>
+    <p class="mono small" id="ch-status" role="status" aria-live="polite"></p>
+  </header>
+
+  <section class="panel objectives">
+    <h2>Objectives</h2>
+    <p class="small">By the end of this chapter you should be able to:</p>
+    <ul><li>Diagnose a no-start or a breakdown with the fuel, spark, air and crank method, and by reading smoke, smells, sounds and fluids.</li><li>Fix the common roadside failures well enough to get home safely.</li><li>Explain what an EMP and a solar storm can and cannot do to vehicles, and harden a household&#39;s vehicles sensibly.</li><li>Build and test a Faraday container for spare electronics and parts.</li><li>Move fuel safely, calculate range honestly, and ration fuel in a long outage.</li></ul>
+    <h3>Read alongside</h3>
+    <ul class="small"><li><a href="../../t/roadside-repairs/">Roadside repairs that get you moving</a></li><li><a href="../../t/vehicle-diagnosis/">Diagnosing car trouble without a scan tool</a></li><li><a href="../../t/emp-and-vehicles/">EMP, solar storms and your vehicle</a></li><li><a href="../../t/faraday-protection/">Protecting electronics with a Faraday container</a></li><li><a href="../../t/fuel-transfer-range/">Moving fuel and stretching your range</a></li><li><a href="../../t/fuel-storage/">Storing fuel safely</a></li></ul>
+  </section>
+
+  <div class="prose"><p>In chapter 3.6 you learned to keep a vehicle ready and to evacuate. This chapter is for when something breaks and there's no tow truck coming, or when the problem isn't the car at all but the fuel, the roads and the grid around it.</p>
+<h2 id="think-like-a-mechanic">Think like a mechanic</h2>
+<p>Mechanics don't guess. They narrow it down.</p>
+<ol>
+<li><strong>What changed?</strong> After fueling, after a cold night, after a pothole, after deep water?</li>
+<li><strong>What does the dash say?</strong> Red means stop now: oil pressure, temperature, charging, brakes. Amber means soon. A <strong>flashing</strong> check-engine light means slow down and stop soon.</li>
+<li><strong>Won't start? Work the chain: crank, fuel, spark, air.</strong> No crank is electrical (terminals, battery, starter). Cranks but won't catch is fuel, spark or air: listen for the fuel pump's two-second hum at key-on, and smell the tailpipe for raw fuel.</li>
+<li><strong>Use your senses.</strong> Smoke color, smells, sounds, puddle colors and how the car feels tell you most of what a scan tool would. The tables in <a href="../../t/vehicle-diagnosis/">diagnosing car trouble without a scan tool</a> are worth printing for the glove box.</li>
+</ol>
+<h2 id="the-big-five-roadside-failures">The big five roadside failures</h2>
+<table>
+<thead>
+<tr>
+<th>Failure</th>
+<th>Field fix</th>
+<th>Key danger</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flat tire</td>
+<td>Spare, or plug a tread puncture and reinflate</td>
+<td>Working on the traffic side; jacking on soft ground</td>
+</tr>
+<tr>
+<td>Dead battery</td>
+<td>Clean terminals, jump pack</td>
+<td>Hydrogen gas; frozen or cracked batteries</td>
+</tr>
+<tr>
+<td>Overheating</td>
+<td>Heater on full, pull over, cool, top up, tape small hose leaks</td>
+<td><strong>Never open a hot radiator cap</strong></td>
+</tr>
+<tr>
+<td>Broken belt</td>
+<td>Replace with a spare; drive in short hops only if the water pump isn't on that belt</td>
+<td>Overheating in minutes</td>
+</tr>
+<tr>
+<td>Blown fuse</td>
+<td>Same-amp spare; swap relays with a nonessential circuit to test</td>
+<td>A higher-amp fuse can start a fire</td>
+</tr>
+</tbody>
+</table>
+<p>Details and kit list: <a href="../../t/roadside-repairs/">roadside repairs that get you moving</a>.</p>
+<h2 id="emp-and-solar-storms-separate-the-myth-from-the-plan">EMP and solar storms: separate the myth from the plan</h2>
+<p><strong>A solar storm</strong> threatens the grid, not your car. Your vehicle runs fine; the gas pumps, traffic lights and cell towers might not.</p>
+<p><strong>A high-altitude <button type="button" class="term" data-term="EMP">EMP</button></strong> adds a fast pulse (E1) that can damage small electronics. Government testing of 1986 to 2002 vehicles found that engines off were unharmed, a few running vehicles stalled and most restarted, and many had minor glitches. The bigger effect would be crashes and blocked roads from vehicles stalling at once, and the grid going down for a long time.</p>
+<p>So the household plan, in order:</p>
+<ol>
+<li><strong>Fuel</strong> in the tank (above half) and in rotated cans.</li>
+<li><strong>Paper maps</strong> and a planned route home.</li>
+<li><strong>A shielded box of spares</strong>: radio, jump pack, code reader, and, for an older backup vehicle, its engine computer, ignition module and relays, labeled.</li>
+<li><strong>A no-fuel backup</strong>, like a bicycle.</li>
+</ol>
+<p>Spending thousands on a 1970s truck is optional. A vehicle you maintain well, with fuel and spares, is the realistic goal. See <a href="../../t/emp-and-vehicles/">EMP, solar storms and your vehicle</a>.</p>
+<h2 id="faraday-containers">Faraday containers</h2>
+<p>A closed metal container, lined inside, with a lid that makes metal contact all the way around. A galvanized trash can, an ammo can with the gasket bridged, or nested foil-wrapped boxes all work. <strong>Test it</strong>: a phone inside shouldn't ring, and a radio inside shouldn't play. Store spares, not daily-use gear, and tape the contents list to the lid. See <a href="../../t/faraday-protection/">protecting electronics with a Faraday container</a>.</p>
+<h2 id="fuel-when-the-pumps-stop">Fuel when the pumps stop</h2>
+<ul>
+<li><strong>Never siphon by mouth.</strong> Use a hand transfer pump or shaker siphon, outdoors, can on the ground.</li>
+<li>Modern cars resist siphoning on purpose; equipment and older vehicles are easier sources of your own fuel.</li>
+<li><strong>Range = gallons × real mpg</strong>, reduced 15 to 30 percent for load, winter and detours, minus a reserve of at least 50 miles.</li>
+<li>Slowing to 55 mph and driving gently can add 15 percent or more.</li>
+<li>Generators are fuel hogs. Run them on a schedule.</li>
+<li>Fuel is precious in a long outage. Log it, ration it, and don't advertise it.</li>
+</ul>
+<p>The Fuel tab on the <a href="../../tools/#fuel">Tools page</a> runs these numbers for your own vehicle. Details: <a href="../../t/fuel-transfer-range/">moving fuel and stretching your range</a>.</p></div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-h">
+    <h2 id="quiz-h">Quiz</h2>
+    <p class="small screen-only">Pick one answer for each question, then check. You need 80% to pass. Every answer comes with an explanation.</p>
+    <form id="quiz-form">
+      <fieldset class="q" data-q="0" data-answer="0">
+        <legend><span class="mono dim small">Q1</span> You turn the key and hear a single click. The dash lights come on but the engine doesn&#39;t crank. What do you check first?</legend>
+        <label class="choice"><input type="radio" name="q0" value="0"> <span><span class="print-only">A. </span>The battery terminals for corrosion or looseness, then the battery charge</span></label>
+        <label class="choice"><input type="radio" name="q0" value="1"> <span><span class="print-only">B. </span>The air filter</span></label>
+        <label class="choice"><input type="radio" name="q0" value="2"> <span><span class="print-only">C. </span>The fuel filter</span></label>
+        <label class="choice"><input type="radio" name="q0" value="3"> <span><span class="print-only">D. </span>The spark plugs</span></label>
+        <div class="why" hidden><p>No crank means the starter isn't getting enough current. Loose or corroded terminals and a weak battery are the usual causes, and both are fixable on the roadside. Spark, fuel and air only matter once the engine cranks.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="1" data-answer="3">
+        <legend><span class="mono dim small">Q2</span> The engine cranks normally but won&#39;t start. You smell strong raw gasoline at the tailpipe. What does that suggest?</legend>
+        <label class="choice"><input type="radio" name="q1" value="0"> <span><span class="print-only">A. </span>The battery is dead</span></label>
+        <label class="choice"><input type="radio" name="q1" value="1"> <span><span class="print-only">B. </span>The starter has failed</span></label>
+        <label class="choice"><input type="radio" name="q1" value="2"> <span><span class="print-only">C. </span>There&#39;s no fuel at all</span></label>
+        <label class="choice"><input type="radio" name="q1" value="3"> <span><span class="print-only">D. </span>Fuel is arriving but not burning, so look at spark (or flooding)</span></label>
+        <div class="why" hidden><p>Fuel smell with no start points away from the fuel system and toward ignition or a flooded engine. No fuel smell at all would point toward the fuel pump, its fuse or relay, or an empty tank.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="2" data-answer="1">
+        <legend><span class="mono dim small">Q3</span> The check-engine light starts **flashing** while you drive. What should you do?</legend>
+        <label class="choice"><input type="radio" name="q2" value="0"> <span><span class="print-only">A. </span>Speed up to clear it</span></label>
+        <label class="choice"><input type="radio" name="q2" value="1"> <span><span class="print-only">B. </span>Slow down and stop soon; a severe misfire can overheat the catalytic converter</span></label>
+        <label class="choice"><input type="radio" name="q2" value="2"> <span><span class="print-only">C. </span>Ignore it until the next oil change</span></label>
+        <label class="choice"><input type="radio" name="q2" value="3"> <span><span class="print-only">D. </span>Disconnect the battery while driving</span></label>
+        <div class="why" hidden><p>A steady check-engine light usually means get it checked soon. A flashing one means a severe misfire is dumping unburned fuel into the exhaust, which can overheat the converter and even start a fire.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="3" data-answer="0">
+        <legend><span class="mono dim small">Q4</span> Which puddle color means you should not drive the car at all?</legend>
+        <label class="choice"><input type="radio" name="q3" value="0"> <span><span class="print-only">A. </span>Light yellow to brown, very slick, near a wheel (brake fluid)</span></label>
+        <label class="choice"><input type="radio" name="q3" value="1"> <span><span class="print-only">B. </span>A few drops of brown oil</span></label>
+        <label class="choice"><input type="radio" name="q3" value="2"> <span><span class="print-only">C. </span>Clear water under the front passenger side</span></label>
+        <label class="choice"><input type="radio" name="q3" value="3"> <span><span class="print-only">D. </span>Blue washer fluid</span></label>
+        <div class="why" hidden><p>Clear water is usually AC condensation, and a few drops of oil or washer fluid aren't urgent. Leaking brake fluid can leave you without brakes.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="4" data-answer="0">
+        <legend><span class="mono dim small">Q5</span> What does a severe solar (geomagnetic) storm do to a car that is parked or being driven?</legend>
+        <label class="choice"><input type="radio" name="q4" value="0"> <span><span class="print-only">A. </span>Essentially nothing directly; the danger is to the power grid, so fuel pumps and signals may fail</span></label>
+        <label class="choice"><input type="radio" name="q4" value="1"> <span><span class="print-only">B. </span>Destroys the engine computer</span></label>
+        <label class="choice"><input type="radio" name="q4" value="2"> <span><span class="print-only">C. </span>Melts the wiring</span></label>
+        <label class="choice"><input type="radio" name="q4" value="3"> <span><span class="print-only">D. </span>Drains the battery</span></label>
+        <div class="why" hidden><p>Solar storms induce currents in very long conductors like power lines. Cars are far too small to be affected. A high-altitude nuclear EMP is different because of its fast E1 pulse.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="5" data-answer="2">
+        <legend><span class="mono dim small">Q6</span> In the EMP Commission&#39;s tests of running cars, what generally happened?</legend>
+        <label class="choice"><input type="radio" name="q5" value="0"> <span><span class="print-only">A. </span>Only diesel trucks stopped</span></label>
+        <label class="choice"><input type="radio" name="q5" value="1"> <span><span class="print-only">B. </span>Every car was permanently disabled</span></label>
+        <label class="choice"><input type="radio" name="q5" value="2"> <span><span class="print-only">C. </span>A few stalled and most of those restarted; many had minor glitches; none were damaged with the engine off</span></label>
+        <label class="choice"><input type="radio" name="q5" value="3"> <span><span class="print-only">D. </span>Nothing at all happened to any car</span></label>
+        <div class="why" hidden><p>Testing showed vehicles were more robust than popular fiction suggests, with the caveats that testing stopped at the first sign of effects and the vehicles tested were 1986 to 2002 models.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="6" data-answer="1">
+        <legend><span class="mono dim small">Q7</span> What is the single most important thing that makes a Faraday container work?</legend>
+        <label class="choice"><input type="radio" name="q6" value="0"> <span><span class="print-only">A. </span>Being grounded to a water pipe</span></label>
+        <label class="choice"><input type="radio" name="q6" value="1"> <span><span class="print-only">B. </span>Continuous metal on every side, including a lid with metal-to-metal contact all the way around</span></label>
+        <label class="choice"><input type="radio" name="q6" value="2"> <span><span class="print-only">C. </span>Very thick steel</span></label>
+        <label class="choice"><input type="radio" name="q6" value="3"> <span><span class="print-only">D. </span>Being made of copper</span></label>
+        <div class="why" hidden><p>Gaps and slots let energy in. Thickness matters little, and grounding isn't needed for a small container. Line the inside so nothing touches the metal walls.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="7" data-answer="3">
+        <legend><span class="mono dim small">Q8</span> What&#39;s the safe way to move gasoline from a lawn tractor into a can?</legend>
+        <label class="choice"><input type="radio" name="q7" value="0"> <span><span class="print-only">A. </span>Do it in the garage with the door closed to keep dust out</span></label>
+        <label class="choice"><input type="radio" name="q7" value="1"> <span><span class="print-only">B. </span>Pour it from the tank while the engine is hot</span></label>
+        <label class="choice"><input type="radio" name="q7" value="2"> <span><span class="print-only">C. </span>Start the siphon by mouth</span></label>
+        <label class="choice"><input type="radio" name="q7" value="3"> <span><span class="print-only">D. </span>A hand transfer pump or shaker siphon, outdoors, with the can on the ground</span></label>
+        <div class="why" hidden><p>Mouth-siphoning can put fuel in your lungs and cause a deadly chemical pneumonia. Work outdoors, away from flame, with the can on the ground to discharge static.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="8" data-answer="3">
+        <legend><span class="mono dim small">Q9</span> Your car gets 24 mpg on the highway. You have 8 gallons and need to drive 170 miles in winter with a loaded car (about 15% worse). Can you make it with a 50-mile reserve?</legend>
+        <label class="choice"><input type="radio" name="q8" value="0"> <span><span class="print-only">A. </span>There&#39;s no way to estimate this</span></label>
+        <label class="choice"><input type="radio" name="q8" value="1"> <span><span class="print-only">B. </span>Yes, exactly</span></label>
+        <label class="choice"><input type="radio" name="q8" value="2"> <span><span class="print-only">C. </span>Yes, easily: 192 miles</span></label>
+        <label class="choice"><input type="radio" name="q8" value="3"> <span><span class="print-only">D. </span>No. About 163 miles of range, short of 220 with reserve and even short of the trip</span></label>
+        <div class="why" hidden><p>24 × 0.85 ≈ 20.4 mpg; 8 × 20.4 ≈ 163 miles. That's short of the 170-mile trip, let alone the reserve. Slowing to 55 mph, shedding weight, or carrying one more can changes the answer.</p></div>
+      </fieldset>
+      <div class="quiz-actions screen-only">
+        <button type="submit" class="btn btn-primary">Check answers</button>
+        <button type="button" class="btn" id="quiz-reset" hidden>Try again</button>
+      </div>
+      <p class="mono quiz-result" id="quiz-result" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="scenarios" aria-labelledby="scen-h">
+    <h2 id="scen-h">Scenario problems</h2>
+    <p class="small screen-only">Write your own plan first. Then reveal the model answer, compare, and tick each point your plan covered. Your writing stays on this device.</p>
+    <div class="panel scenario" data-s="0" data-points="6">
+      <h3><span class="scen-num">S1</span>Dead on a gravel road</h3>
+      <div class="scen-setup"><p>It's a gray March afternoon, 38°F, and you're driving home to Grinnell on a county gravel road after visiting a farm. Your 2011 sedan sputters, the battery light comes on, and over the next few minutes the dash lights dim and the radio cuts out. You pull over. The engine stalls and now only clicks. There's a faint squeal you noticed this morning at startup. You have one bar of cell signal, a jump pack in the trunk, a basic tool kit, a headlamp, and 22 miles to home. Sunset is in 90 minutes.</p></div>
+      <div class="scen-ask"><strong class="label">Your task</strong><p>What failed, what can you do about it here, and how do you get home safely?</p></div>
+      <label class="screen-only scen-label" for="s0-ans">Your answer</label>
+      <textarea class="scen-answer screen-only" id="s0-ans" rows="6" placeholder="Write your plan, step by step. Be specific: who, what, in what order, and why."></textarea>
+      <div class="print-only answer-lines" aria-hidden="true"></div>
+      <div class="scen-buttons screen-only">
+        <button type="button" class="btn btn-primary" data-reveal>Reveal model answer</button>
+        <button type="button" class="btn" data-copy title="Copies the problem, your answer and the grading points so you can paste them into an AI chat while online">Copy for AI coach</button>
+      </div>
+      <div class="model course-answer" hidden>
+        <h4 class="green">Model answer</h4>
+        <p><strong>Diagnosis:</strong> the morning squeal plus the battery light, then everything electrical fading, means the <strong>charging system</strong> quit, most likely a slipping or broken <strong>serpentine belt</strong> or the alternator itself. The car ran on battery alone until the battery was drained. The click now is a dead battery, not a starter problem.</p>
+<p><strong>Check (engine off, hood up):</strong></p>
+<ul>
+<li>Is the belt there? If it's gone or shredded, check the routing diagram: does it also drive the <strong>water pump</strong>? If yes, the engine will overheat within minutes of restarting.</li>
+<li>Battery terminals tight and clean.</li>
+</ul>
+<p><strong>Options:</strong></p>
+<ol>
+<li><strong>Belt intact and tight, so the alternator is the likely problem:</strong> jump with the pack, turn off every electrical load (radio, blower, heated seats, rear defrost; lights only as required for safety), and drive straight home. A charged battery alone usually gives 30 to 60 minutes, which may or may not cover 22 miles of gravel. If the car dies again, you'll be on foot or calling, so know which it will be before you set off.</li>
+<li><strong>Belt gone but it doesn't drive the water pump:</strong> same as above, but watch the temperature gauge too.</li>
+<li><strong>Belt gone and it drives the water pump:</strong> don't drive more than a mile or two at a time; you'll cook the engine. Use the bar of signal now to call someone to pick you up or to text your location, before the phone dies.</li>
+</ol>
+<p><strong>Safety:</strong> you have 90 minutes of light and it's cold. Decide quickly. Text your exact location (road names, the nearest farm address) while you have signal. If you end up waiting, stay with the car, put on every layer, and don't start walking 22 miles at dusk in 38°F on gravel without a plan.</p>
+        <h4 class="amber">Self-grade: did your plan…</h4>
+        <ul class="rubric">
+          <li><label><input type="checkbox" data-point="0"> <span>Connects the squeal, battery light and fading electrics to a charging-system failure</span></label></li>
+          <li><label><input type="checkbox" data-point="1"> <span>Recognizes the clicking is a drained battery, not a bad starter</span></label></li>
+          <li><label><input type="checkbox" data-point="2"> <span>Checks the belt and whether it drives the water pump</span></label></li>
+          <li><label><input type="checkbox" data-point="3"> <span>Jumps the car and cuts electrical load to stretch battery time</span></label></li>
+          <li><label><input type="checkbox" data-point="4"> <span>Uses the cell signal immediately to share an exact location</span></label></li>
+          <li><label><input type="checkbox" data-point="5"> <span>Considers daylight, temperature and staying with the car if it can&#39;t move</span></label></li>
+        </ul>
+        <p class="mono small" data-scen-score></p>
+      </div>
+      <script type="application/json" class="scen-data">{"ask": "What failed, what can you do about it here, and how do you get home safely?", "points": ["Connects the squeal, battery light and fading electrics to a charging-system failure", "Recognizes the clicking is a drained battery, not a bad starter", "Checks the belt and whether it drives the water pump", "Jumps the car and cuts electrical load to stretch battery time", "Uses the cell signal immediately to share an exact location", "Considers daylight, temperature and staying with the car if it can\u0027t move"], "setup": "It\u0027s a gray March afternoon, 38\u00b0F, and you\u0027re driving home to Grinnell on a county gravel road after visiting a farm. Your 2011 sedan sputters, the battery light comes on, and over the next few minutes the dash lights dim and the radio cuts out. You pull over. The engine stalls and now only clicks. There\u0027s a faint squeal you noticed this morning at startup. You have one bar of cell signal, a jump pack in the trunk, a basic tool kit, a headlamp, and 22 miles to home. Sunset is in 90 minutes.", "title": "Dead on a gravel road"}</script>
+    </div>
+    <div class="panel scenario" data-s="1" data-points="7">
+      <h3><span class="scen-num">S2</span>The fuel picture after the grid fails</h3>
+      <div class="scen-setup"><p>A severe solar storm has damaged transformers across the upper Midwest. Officials say power in your part of Cedar Rapids may take weeks to restore. Stations are closed. Your household has: a 2018 SUV (19 mpg, half a tank of a 19-gallon tank), a 2006 pickup (16 mpg, full 26-gallon tank), 15 gallons of stabilized gas in three cans in the detached garage, a 5,500-watt generator that burns about 0.6 gallons an hour at half load, and a riding mower with 2 gallons in it. Your elderly mother lives in Marion, about 8 miles away, and needs a check-in every two days. Your family in Des Moines (130 miles) has asked you to come stay.</p></div>
+      <div class="scen-ask"><strong class="label">Your task</strong><p>Build a fuel plan for the next three weeks: what you'll run, how much it costs in fuel, and whether going to Des Moines makes sense.</p></div>
+      <label class="screen-only scen-label" for="s1-ans">Your answer</label>
+      <textarea class="scen-answer screen-only" id="s1-ans" rows="6" placeholder="Write your plan, step by step. Be specific: who, what, in what order, and why."></textarea>
+      <div class="print-only answer-lines" aria-hidden="true"></div>
+      <div class="scen-buttons screen-only">
+        <button type="button" class="btn btn-primary" data-reveal>Reveal model answer</button>
+        <button type="button" class="btn" data-copy title="Copies the problem, your answer and the grading points so you can paste them into an AI chat while online">Copy for AI coach</button>
+      </div>
+      <div class="model course-answer" hidden>
+        <h4 class="green">Model answer</h4>
+        <p><strong>Inventory:</strong> SUV 9.5 gal, pickup 26 gal, cans 15 gal, mower 2 gal. <strong>Total about 52 gallons.</strong> The cars still run; this is a grid event, not a vehicle event.</p>
+<p><strong>Generator:</strong> running it all day burns 14+ gallons a day and would empty everything in under 4 days. Instead run it <strong>about 3 hours a day</strong> (morning and evening) for the freezer, fridge, sump and charging: about <strong>2 gallons a day, 40 gallons for 3 weeks.</strong> That's most of your fuel, so look for savings: consolidate food, cook with a camp stove, charge from car batteries while driving anyway.</p>
+<p><strong>Check-ins on Mom:</strong> 16 miles round trip in the SUV (19 mpg) is under a gallon. Every two days for 3 weeks is about <strong>10 trips, 8 to 9 gallons.</strong> Better: bring her to your house, which saves the fuel and a worry, or arrange a neighbor near her.</p>
+<p><strong>Des Moines:</strong> 130 miles in the SUV is about 7 gallons one way at 19 mpg, more if loaded. Possible, but ask: is the grid up there? If the storm damage is regional, you'd be trading a known house with fuel and supplies for someone else's house with neither. If Des Moines has power, going <strong>once</strong>, early, with Mom, before fuel gets scarcer, can be the best plan. Decide within the first few days, not after you've burned your fuel.</p>
+<p><strong>Rules for the household:</strong> one "fuel car" (the SUV, better mpg); the pickup's tank is the reserve; log every gallon; don't advertise the generator or the fuel. Keep at least enough fuel in reserve for one emergency trip to a hospital (St. Luke's or Mercy is a few miles).</p>
+        <h4 class="amber">Self-grade: did your plan…</h4>
+        <ul class="rubric">
+          <li><label><input type="checkbox" data-point="0"> <span>Totals all fuel on hand, including vehicle tanks and equipment</span></label></li>
+          <li><label><input type="checkbox" data-point="1"> <span>Recognizes the vehicles still work after a solar storm; the problem is fuel and the grid</span></label></li>
+          <li><label><input type="checkbox" data-point="2"> <span>Calculates that continuous generator use would burn through fuel in days</span></label></li>
+          <li><label><input type="checkbox" data-point="3"> <span>Sets a limited generator schedule with a fuel estimate</span></label></li>
+          <li><label><input type="checkbox" data-point="4"> <span>Costs out the check-ins and considers bringing Mom in instead</span></label></li>
+          <li><label><input type="checkbox" data-point="5"> <span>Weighs Des Moines on whether that area has power, and decides early</span></label></li>
+          <li><label><input type="checkbox" data-point="6"> <span>Keeps a reserve for a medical emergency, logs fuel, and keeps quiet about supplies</span></label></li>
+        </ul>
+        <p class="mono small" data-scen-score></p>
+      </div>
+      <script type="application/json" class="scen-data">{"ask": "Build a fuel plan for the next three weeks: what you\u0027ll run, how much it costs in fuel, and whether going to Des Moines makes sense.", "points": ["Totals all fuel on hand, including vehicle tanks and equipment", "Recognizes the vehicles still work after a solar storm; the problem is fuel and the grid", "Calculates that continuous generator use would burn through fuel in days", "Sets a limited generator schedule with a fuel estimate", "Costs out the check-ins and considers bringing Mom in instead", "Weighs Des Moines on whether that area has power, and decides early", "Keeps a reserve for a medical emergency, logs fuel, and keeps quiet about supplies"], "setup": "A severe solar storm has damaged transformers across the upper Midwest. Officials say power in your part of Cedar Rapids may take weeks to restore. Stations are closed. Your household has: a 2018 SUV (19 mpg, half a tank of a 19-gallon tank), a 2006 pickup (16 mpg, full 26-gallon tank), 15 gallons of stabilized gas in three cans in the detached garage, a 5,500-watt generator that burns about 0.6 gallons an hour at half load, and a riding mower with 2 gallons in it. Your elderly mother lives in Marion, about 8 miles away, and needs a check-in every two days. Your family in Des Moines (130 miles) has asked you to come stay.", "title": "The fuel picture after the grid fails"}</script>
+    </div>
+  </section>
+
+  <section class="drills" aria-labelledby="drill-h">
+    <h2 id="drill-h">Field drills</h2>
+    <p class="small">Do these for real. Tick each one when you have done it at least once.</p>
+    <ul class="rubric">
+      <li><label><input type="checkbox" data-drill="0"> <span><p>Plug a nail hole in a scrap tire (ask a tire shop for an old one), then inflate it and check for leaks with soapy water.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="1"> <span><p>Change a tire on your own car in your driveway, timed, using only what's in the car. Note anything missing.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="2"> <span><p>Find every fuse box in your car, take a photo of each fuse chart, and save the photos offline.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="3"> <span><p>Do a 'cold start' listening exercise: turn the key to On without starting and listen for the fuel pump; then start the car with the hood up and learn what normal sounds like.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="4"> <span><p>Build a Faraday container from a galvanized can or nested foil-wrapped boxes, test it with a phone and a radio, and pack your spare radio and a labeled list.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="5"> <span><p>Calculate your real highway mpg over two tanks, then enter it in the Fuel tab on the Tools page with your tank size and the distance to your out-of-town meeting place.</p></span></label></li>
+    </ul>
+  </section>
+
+  <section class="print-only answer-key">
+    <h2>Answer key</h2>
+    <ol><li><strong>A.</strong> No crank means the starter isn&#39;t getting enough current. Loose or corroded terminals and a weak battery are the usual causes, and both are fixable on the roadside. Spark, fuel and air only matter once the engine cranks.</li><li><strong>D.</strong> Fuel smell with no start points away from the fuel system and toward ignition or a flooded engine. No fuel smell at all would point toward the fuel pump, its fuse or relay, or an empty tank.</li><li><strong>B.</strong> A steady check-engine light usually means get it checked soon. A flashing one means a severe misfire is dumping unburned fuel into the exhaust, which can overheat the converter and even start a fire.</li><li><strong>A.</strong> Clear water is usually AC condensation, and a few drops of oil or washer fluid aren&#39;t urgent. Leaking brake fluid can leave you without brakes.</li><li><strong>A.</strong> Solar storms induce currents in very long conductors like power lines. Cars are far too small to be affected. A high-altitude nuclear EMP is different because of its fast E1 pulse.</li><li><strong>C.</strong> Testing showed vehicles were more robust than popular fiction suggests, with the caveats that testing stopped at the first sign of effects and the vehicles tested were 1986 to 2002 models.</li><li><strong>B.</strong> Gaps and slots let energy in. Thickness matters little, and grounding isn&#39;t needed for a small container. Line the inside so nothing touches the metal walls.</li><li><strong>D.</strong> Mouth-siphoning can put fuel in your lungs and cause a deadly chemical pneumonia. Work outdoors, away from flame, with the can on the ground to discharge static.</li><li><strong>D.</strong> 24 × 0.85 ≈ 20.4 mpg; 8 × 20.4 ≈ 163 miles. That&#39;s short of the 170-mile trip, let alone the reserve. Slowing to 55 mph, shedding weight, or carrying one more can changes the answer.</li></ol>
+  </section>
+
+  <section class="print-only terms">
+    <h2>Terms used</h2>
+    <dl><dt>EMP</dt><dd>Electromagnetic pulse. A burst of energy from a nuclear detonation high above the atmosphere that can damage electronics and the power grid over a wide area.</dd></dl>
+  </section>
+
+  <section class="sources">
+    <h2>Sources and further reading</h2>
+    <ul>
+      <li>Report of the Commission to Assess the Threat to the United States from Electromagnetic Pulse (EMP) Attack: Critical National Infrastructures (2008) <span class="dim">(Public domain (US government))</span></li>
+      <li><a href="https://www.swpc.noaa.gov/phenomena/geomagnetic-storms" rel="noopener">NOAA Space Weather Prediction Center: Geomagnetic Storms</a><span class="print-only url"> https://www.swpc.noaa.gov/phenomena/geomagnetic-storms</span> <span class="dim">(Public domain (US government))</span></li>
+      <li><a href="https://www.fueleconomy.gov/feg/driveHabits.jsp" rel="noopener">FuelEconomy.gov: Driving More Efficiently</a><span class="print-only url"> https://www.fueleconomy.gov/feg/driveHabits.jsp</span> <span class="dim">(Public domain (US government))</span></li>
+      <li><a href="https://www.nhtsa.gov/equipment/tires" rel="noopener">NHTSA: Tires</a><span class="print-only url"> https://www.nhtsa.gov/equipment/tires</span> <span class="dim">(Public domain (US government))</span></li>
+    </ul>
+  </section>
+</article>
+
+<nav class="chapter-nav screen-only" aria-label="Chapters">
+<a class="btn" href="../../course/rebuilding-skills/">← Rebuilding skills</a>  <a class="btn" href="../../course/">All chapters</a>
+<a class="btn btn-primary" href="../../course/black-swans/">Black swans: planning for the unthinkable →</a></nav>
+<script type="application/json" id="page-terms">{"EMP": "Electromagnetic pulse. A burst of energy from a nuclear detonation high above the atmosphere that can damage electronics and the power grid over a wide area."}</script>
+</main>
+<footer class="foot wrap">
+  <p class="disclaimer"><strong>Educational content only.</strong> Not a substitute for professional medical, legal or emergency guidance. Always follow official instructions during an emergency. In danger, call 911.</p>
+  <p class="foot-links"><a href="../../about/">About and sources</a> <a href="../../glossary/">Glossary</a> <a href="../../course/">Training course</a> <a href="../../manuals/">Manuals</a> <a href="../../library/">Free library</a> <a href="../../vehicles/">My vehicles</a> <a href="../../offline/">Offline settings</a> <a href="../../print/binder/">Print binder</a></p>
+  <p class="build">Build 2026-11-29 18:54 UTC</p>
+</footer>
+<nav class="tabbar" aria-label="Main">
+  <a href="../../" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-home"/></svg>Home</a>
+  <a href="../../search/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-search"/></svg>Search</a>
+  <a href="../../course/" aria-current="page"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-train"/></svg>Train</a>
+  <a href="../../map/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-map"/></svg>Map</a>
+  <a href="../../tools/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-tools"/></svg>Tools</a>
+  <a href="../../status/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-status"/></svg>Status</a>
+</nav>
+<div class="popover" id="term-pop" role="dialog" aria-modal="false" hidden>
+  <div class="popover-head"><strong id="term-pop-title"></strong><button type="button" class="icon-btn" id="term-pop-close" aria-label="Close definition"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-close"/></svg></button></div>
+  <p id="term-pop-body"></p>
+  <a href="../../glossary/" class="small">Open glossary</a>
+</div>
+<div class="toast" id="update-toast" hidden><span>Update ready.</span> <button type="button" id="update-reload">Reload</button></div>
+<script src="../../js/region.js" defer></script>
+<script src="../../js/store.js" defer></script>
+<script src="../../js/course.js" defer></script>
+<script src="../../js/app.js" defer></script>
+</body>
+</html>

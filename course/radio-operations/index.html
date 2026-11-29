@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radio operations · Training course · Handcrank</title>
+<meta name="description" content="Using FRS, GMRS and ham radio well: procedures, nets, relays and signal plans.">
+<meta name="theme-color" content="#131211">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Handcrank">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<script>try{var t=localStorage.getItem("ir-theme");if(t)document.documentElement.dataset.theme=t;if(t==="light")document.querySelector('meta[name="theme-color"]').content="#f7f4ef";}catch(e){}</script>
+<link rel="stylesheet" href="../../css/app.css">
+<link rel="stylesheet" href="../../css/print.css" media="print">
+</head>
+<body data-root="../../" data-built="2026-11-29T18:54:24+00:00">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="../../" aria-label="Handcrank home"><svg class="ico brand-mark" aria-hidden="true"><use href="../../icons/sprite.svg#i-mark"/></svg><span>Handcrank</span></a>
+  <div class="topbar-right">
+    <a class="region-chip mono" id="region-chip" href="../../region/" aria-label="Your state (change)" title="Your state">IA</a>
+    <span class="net" id="net" role="status" aria-live="polite">ONLINE</span>
+    <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><svg class="ico i-sun" aria-hidden="true"><use href="../../icons/sprite.svg#i-sun"/></svg><svg class="ico i-moon" aria-hidden="true"><use href="../../icons/sprite.svg#i-moon"/></svg></button>
+  </div>
+</header>
+<main id="main" class="wrap">
+<div class="page-head">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../../">Home</a><span class="sep" aria-hidden="true">/</span><a href="../../course/">Course</a><span class="sep" aria-hidden="true">/</span><span>Level 2 · Core skills</span>
+  </nav>
+  <div class="topic-actions"><button type="button" class="btn btn-ghost" data-print aria-label="Print or save as PDF"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-print"/></svg><span class="small">Print</span></button></div>
+</div>
+<article class="topic chapter" id="chapter" data-chapter="radio-operations" data-pass="80" data-quiz-count="8" data-scen-count="2">
+  <header class="topic-head">
+    <p class="kicker">Chapter 2.11 · Rank OPERATOR</p>
+    <h1>Radio operations</h1>
+    <p class="lead">Using FRS, GMRS and ham radio well: procedures, nets, relays and signal plans.</p>
+    <p class="meta"><span class="tag">45 min</span><span class="tag">8 questions</span><span class="tag">2 scenarios</span><span>Reviewed 2026-11-28</span></p>
+    <p class="mono small" id="ch-status" role="status" aria-live="polite"></p>
+  </header>
+
+  <section class="panel objectives">
+    <h2>Objectives</h2>
+    <p class="small">By the end of this chapter you should be able to:</p>
+    <ul><li>Choose the right radio service for a job and know the license rules.</li><li>Use clear radio procedure (call signs, plain language, brevity, listening first).</li><li>Pass a formal message accurately with a standard format.</li><li>Run or join a net, and use relays to extend range.</li><li>Build a radio signal plan with primary, alternate, contingency and emergency methods.</li></ul>
+    <h3>Read alongside</h3>
+    <ul class="small"><li><a href="../../t/frs-gmrs/">FRS and GMRS radio channels</a></li><li><a href="../../t/ham-radio-basics/">Ham radio basics for emergencies</a></li><li><a href="../../t/signal-plan/">Making a family signal plan</a></li><li><a href="../../t/noaa-weather-radio/">NOAA weather radio</a></li></ul>
+  </section>
+
+  <div class="prose"><p>Owning a radio and communicating well with it are different skills. In a real emergency, channels get crowded, people talk over each other, messages get garbled, and batteries die. This chapter turns radio gear into a working communications system.</p>
+<h2 id="picking-the-right-service">Picking the right service</h2>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>License</th>
+<th>Typical range</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong><button type="button" class="term" data-term="FRS">FRS</button></strong></td>
+<td>None</td>
+<td>Under a mile in town, a few miles in open country</td>
+<td>Family and neighbors close by</td>
+</tr>
+<tr>
+<td><strong><button type="button" class="term" data-term="GMRS">GMRS</button></strong></td>
+<td>$35 FCC license, no test, covers family</td>
+<td>A few miles; 20+ via repeaters</td>
+<td>Neighborhood networks, vehicles</td>
+</tr>
+<tr>
+<td><strong>CB</strong></td>
+<td>None</td>
+<td>A few miles (more with good antennas and conditions)</td>
+<td>Truckers, highways, rural areas</td>
+</tr>
+<tr>
+<td><strong>Ham (amateur)</strong></td>
+<td>Exam (Technician to start)</td>
+<td>Local repeaters 20 to 50 miles; HF bands across the country</td>
+<td>Emergency nets, long distance, <button type="button" class="term" data-term="ARES">ARES</button></td>
+</tr>
+<tr>
+<td><strong><button type="button" class="term" data-term="NOAA weather radio">NOAA Weather Radio</button></strong></td>
+<td>Receive only</td>
+<td>Varies by transmitter</td>
+<td>Warnings</td>
+</tr>
+</tbody>
+</table>
+<h2 id="radio-procedure">Radio procedure</h2>
+<ul>
+<li><strong>Listen first.</strong> Never key up over someone.</li>
+<li><strong>Think, then talk.</strong> Know what you'll say before you press the button.</li>
+<li><strong>Press, pause, then speak</strong>, so your first word isn't cut off.</li>
+<li><strong>Call format:</strong> "[Who you're calling], this is [you]." Wait for an answer.</li>
+<li><strong>Short and plain:</strong> no codes, no "10-4" confusion. Plain English.</li>
+<li><strong>End clearly:</strong> "Over" if you expect a reply, "Out" if you're done, or just your call sign for hams.</li>
+<li><strong>Emergency priority:</strong> saying "Emergency" or "Priority" means everyone else stops.</li>
+<li><strong>Nothing private:</strong> all of these services can be heard by anyone.</li>
+</ul>
+<h2 id="the-phonetic-alphabet">The phonetic alphabet</h2>
+<p>Use it for names, call signs, street names and medicines: Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu.</p>
+<h2 id="passing-a-formal-message">Passing a formal message</h2>
+<p>Emergency groups use a standard format (such as the ICS-213 general message form or ARRL radiogram). The key parts:</p>
+<ol>
+<li><strong>Precedence</strong> (emergency, priority, routine)</li>
+<li><strong>From and to</strong></li>
+<li><strong>The message</strong>, short and specific, with numbers</li>
+<li><strong>Time</strong>, and who to contact</li>
+</ol>
+<p>Ask for a <strong>readback</strong> on anything critical (medicine names, addresses, numbers).</p>
+<h2 id="nets">Nets</h2>
+<p>A <strong>net</strong> is an organized on-air meeting. <strong>Net control</strong> runs it: opens the net, takes check-ins in order, assigns messages ("traffic"), and keeps a log. In Iowa, ARES groups and many counties run weekly practice nets on local repeaters. Joining one is the best way to learn.</p>
+<h2 id="extending-range">Extending range</h2>
+<p>VHF and UHF radios (FRS, GMRS, most ham handhelds) work mostly by line of sight. To reach farther:</p>
+<ul>
+<li><strong>Get high:</strong> a hilltop, a second story, a grain bin ladder (safely).</li>
+<li><strong>Better antenna:</strong> a vehicle or roof antenna beats a handheld's rubber antenna by a lot.</li>
+<li><strong>Repeaters:</strong> GMRS and ham repeaters on towers retransmit your signal widely.</li>
+<li><strong>Relays:</strong> a station in the middle passes messages along.</li>
+</ul>
+<h2 id="a-pace-plan">A PACE plan</h2>
+<ul>
+<li><strong>P</strong>rimary: the normal way (cell texting).</li>
+<li><strong>A</strong>lternate: the first backup (GMRS on channel X).</li>
+<li><strong>C</strong>ontingency: the next (ham relay, a different channel, a <button type="button" class="term" data-term="repeater">repeater</button>).</li>
+<li><strong>E</strong>mergency: the last resort (runner, meeting point, visual signals).</li>
+</ul>
+<p>Write channels, check-in times, net control, and phone numbers on a card for every person. Practice monthly.</p></div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-h">
+    <h2 id="quiz-h">Quiz</h2>
+    <p class="small screen-only">Pick one answer for each question, then check. You need 80% to pass. Every answer comes with an explanation.</p>
+    <form id="quiz-form">
+      <fieldset class="q" data-q="0" data-answer="2">
+        <legend><span class="mono dim small">Q1</span> What is the first thing you should do before transmitting on a channel?</legend>
+        <label class="choice"><input type="radio" name="q0" value="0"> <span><span class="print-only">A. </span>Turn the power to maximum</span></label>
+        <label class="choice"><input type="radio" name="q0" value="1"> <span><span class="print-only">B. </span>Say &#39;over&#39; three times</span></label>
+        <label class="choice"><input type="radio" name="q0" value="2"> <span><span class="print-only">C. </span>Listen to make sure the channel is clear</span></label>
+        <label class="choice"><input type="radio" name="q0" value="3"> <span><span class="print-only">D. </span>Press the button and talk</span></label>
+        <div class="why" hidden><p>Listening first prevents you from stepping on someone else, possibly an emergency in progress. Listen, then key up, pause a half second, and speak.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="1" data-answer="1">
+        <legend><span class="mono dim small">Q2</span> What&#39;s the national 2-meter FM simplex calling frequency for ham radio?</legend>
+        <label class="choice"><input type="radio" name="q1" value="0"> <span><span class="print-only">A. </span>27.185 MHz</span></label>
+        <label class="choice"><input type="radio" name="q1" value="1"> <span><span class="print-only">B. </span>146.520 MHz</span></label>
+        <label class="choice"><input type="radio" name="q1" value="2"> <span><span class="print-only">C. </span>462.675 MHz</span></label>
+        <label class="choice"><input type="radio" name="q1" value="3"> <span><span class="print-only">D. </span>162.550 MHz</span></label>
+        <div class="why" hidden><p>146.520 MHz is the 2-meter calling frequency. 162.550 is a weather radio channel; 462.675 is GMRS channel 20; 27.185 is CB channel 19.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="2" data-answer="2">
+        <legend><span class="mono dim small">Q3</span> Which statement about radio &#39;privacy codes&#39; on FRS and GMRS is true?</legend>
+        <label class="choice"><input type="radio" name="q2" value="0"> <span><span class="print-only">A. </span>They encrypt your conversation</span></label>
+        <label class="choice"><input type="radio" name="q2" value="1"> <span><span class="print-only">B. </span>They&#39;re required by law</span></label>
+        <label class="choice"><input type="radio" name="q2" value="2"> <span><span class="print-only">C. </span>They only filter what you hear; anyone can still hear you</span></label>
+        <label class="choice"><input type="radio" name="q2" value="3"> <span><span class="print-only">D. </span>They make your radio louder</span></label>
+        <div class="why" hidden><p>CTCSS and DCS tones just mute traffic without the matching tone on your end. They provide zero privacy. Never say anything you wouldn't want a stranger to hear.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="3" data-answer="1">
+        <legend><span class="mono dim small">Q4</span> In radio procedure, what&#39;s the right way to call another station?</legend>
+        <label class="choice"><input type="radio" name="q3" value="0"> <span><span class="print-only">A. </span>&#39;Hello, is anyone there?&#39; repeatedly</span></label>
+        <label class="choice"><input type="radio" name="q3" value="1"> <span><span class="print-only">B. </span>Their name or call sign, then yours: &#39;Base, this is Truck 2&#39;</span></label>
+        <label class="choice"><input type="radio" name="q3" value="2"> <span><span class="print-only">C. </span>Your name only</span></label>
+        <label class="choice"><input type="radio" name="q3" value="3"> <span><span class="print-only">D. </span>Start talking with your message</span></label>
+        <div class="why" hidden><p>'Who you're calling, this is who you are' lets the other station know the message is for them before you start.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="4" data-answer="0">
+        <legend><span class="mono dim small">Q5</span> What is a net?</legend>
+        <label class="choice"><input type="radio" name="q4" value="0"> <span><span class="print-only">A. </span>A scheduled, organized on-air meeting run by a net control station that controls who talks when</span></label>
+        <label class="choice"><input type="radio" name="q4" value="1"> <span><span class="print-only">B. </span>A type of antenna</span></label>
+        <label class="choice"><input type="radio" name="q4" value="2"> <span><span class="print-only">C. </span>An internet connection</span></label>
+        <label class="choice"><input type="radio" name="q4" value="3"> <span><span class="print-only">D. </span>A radio license</span></label>
+        <div class="why" hidden><p>Nets keep busy channels orderly in an emergency. Net control takes check-ins, assigns traffic and keeps a log. ARES groups run practice nets regularly.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="5" data-answer="3">
+        <legend><span class="mono dim small">Q6</span> When may an unlicensed person legally transmit on ham frequencies?</legend>
+        <label class="choice"><input type="radio" name="q5" value="0"> <span><span class="print-only">A. </span>Only on weekends</span></label>
+        <label class="choice"><input type="radio" name="q5" value="1"> <span><span class="print-only">B. </span>Anytime they own a radio</span></label>
+        <label class="choice"><input type="radio" name="q5" value="2"> <span><span class="print-only">C. </span>Never under any circumstances</span></label>
+        <label class="choice"><input type="radio" name="q5" value="3"> <span><span class="print-only">D. </span>In a true emergency with immediate threat to life or property when no other means of communication is available</span></label>
+        <div class="why" hidden><p>FCC rules (47 CFR 97.403) allow any means necessary to communicate in an immediate emergency when normal communication isn't available. It's not a loophole for regular use.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="6" data-answer="2">
+        <legend><span class="mono dim small">Q7</span> What does PACE stand for in a communications plan?</legend>
+        <label class="choice"><input type="radio" name="q6" value="0"> <span><span class="print-only">A. </span>Please Answer Calls Early</span></label>
+        <label class="choice"><input type="radio" name="q6" value="1"> <span><span class="print-only">B. </span>Plan, Act, Check, Evaluate</span></label>
+        <label class="choice"><input type="radio" name="q6" value="2"> <span><span class="print-only">C. </span>Primary, Alternate, Contingency, Emergency</span></label>
+        <label class="choice"><input type="radio" name="q6" value="3"> <span><span class="print-only">D. </span>Power, Antenna, Channel, Equipment</span></label>
+        <div class="why" hidden><p>A PACE plan lists four ways to communicate, in order. If cell texting fails, everyone knows to try GMRS, then a ham relay, then a physical meeting point, for example.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="7" data-answer="1">
+        <legend><span class="mono dim small">Q8</span> Your handheld can&#39;t reach home from 6 miles away. What&#39;s the best way to extend range without more power?</legend>
+        <label class="choice"><input type="radio" name="q7" value="0"> <span><span class="print-only">A. </span>Hold the radio sideways</span></label>
+        <label class="choice"><input type="radio" name="q7" value="1"> <span><span class="print-only">B. </span>Get higher, use a better antenna, or relay through a station in between</span></label>
+        <label class="choice"><input type="radio" name="q7" value="2"> <span><span class="print-only">C. </span>Shout louder into the radio</span></label>
+        <label class="choice"><input type="radio" name="q7" value="3"> <span><span class="print-only">D. </span>Turn on a privacy code</span></label>
+        <div class="why" hidden><p>VHF and UHF radios mostly work by line of sight. Height and a good antenna make a bigger difference than power. A relay station or repeater in the middle can bridge the gap.</p></div>
+      </fieldset>
+      <div class="quiz-actions screen-only">
+        <button type="submit" class="btn btn-primary">Check answers</button>
+        <button type="button" class="btn" id="quiz-reset" hidden>Try again</button>
+      </div>
+      <p class="mono quiz-result" id="quiz-result" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="scenarios" aria-labelledby="scen-h">
+    <h2 id="scen-h">Scenario problems</h2>
+    <p class="small screen-only">Write your own plan first. Then reveal the model answer, compare, and tick each point your plan covered. Your writing stays on this device.</p>
+    <div class="panel scenario" data-s="0" data-points="8">
+      <h3><span class="scen-num">S1</span>Writing the neighborhood PACE plan</h3>
+      <div class="scen-setup"><p>You're organizing communications for 12 households on two rural roads near Decorah after a derecho showed how fast cell service fails. People have a mix of gear: most have phones, five households have FRS/GMRS handhelds, one neighbor is a licensed General-class ham with a base station, and the church 2 miles away has a generator. The terrain is hilly with wooded valleys.</p></div>
+      <div class="scen-ask"><strong class="label">Your task</strong><p>Write a PACE plan, a check-in schedule and the rules you'll give everyone.</p></div>
+      <label class="screen-only scen-label" for="s0-ans">Your answer</label>
+      <textarea class="scen-answer screen-only" id="s0-ans" rows="6" placeholder="Write your plan, step by step. Be specific: who, what, in what order, and why."></textarea>
+      <div class="print-only answer-lines" aria-hidden="true"></div>
+      <div class="scen-buttons screen-only">
+        <button type="button" class="btn btn-primary" data-reveal>Reveal model answer</button>
+        <button type="button" class="btn" data-copy title="Copies the problem, your answer and the grading points so you can paste them into an AI chat while online">Copy for AI coach</button>
+      </div>
+      <div class="model course-answer" hidden>
+        <h4 class="green">Model answer</h4>
+        <p><strong>PACE:</strong></p>
+<ul>
+<li><strong>Primary:</strong> text messages (group text) while cell service works.</li>
+<li><strong>Alternate:</strong> GMRS/FRS on an agreed channel and privacy code (e.g. GMRS channel 17, with channel 20 as backup). Encourage one GMRS license per household ($35, no test, covers family) to use higher power and a repeater if one is available.</li>
+<li><strong>Contingency:</strong> the ham neighbor as a relay to the outside world: he can reach county ARES nets and pass health-and-welfare messages to family elsewhere. He also monitors the GMRS channel at set times.</li>
+<li><strong>Emergency:</strong> physical runner to the church (which has a generator and is a known meeting point), and a sign-up board there. Agreed signal: a white cloth on the mailbox means "we're OK," red means "need help."</li>
+</ul>
+<p><strong>Check-in schedule:</strong> during an emergency, a roll-call net on the GMRS channel at 8 AM and 6 PM, run by a designated net control (with a backup). Each household answers with name and status (OK, need help, need supplies).</p>
+<p><strong>Terrain:</strong> hilly with valleys means handhelds won't reach everyone. Identify which houses on high ground can relay, and test it.</p>
+<p><strong>Rules for everyone:</strong></p>
+<ul>
+<li>Listen before you talk. Keep messages short. Plain language, no codes.</li>
+<li>Emergencies (life-threatening) take priority: say "Emergency" and everyone else stops.</li>
+<li>No sensitive info on the air (when houses are empty, where supplies are kept).</li>
+<li>Batteries: keep spares or a way to recharge.</li>
+<li>Practice: a monthly 10-minute test net on the first Sunday.</li>
+</ul>
+        <h4 class="amber">Self-grade: did your plan…</h4>
+        <ul class="rubric">
+          <li><label><input type="checkbox" data-point="0"> <span>Has four distinct layers (primary, alternate, contingency, emergency)</span></label></li>
+          <li><label><input type="checkbox" data-point="1"> <span>Assigns specific channels and backups</span></label></li>
+          <li><label><input type="checkbox" data-point="2"> <span>Uses the ham operator as a relay to outside help or ARES</span></label></li>
+          <li><label><input type="checkbox" data-point="3"> <span>Includes a non-radio fallback (runner, meeting point, visual signals)</span></label></li>
+          <li><label><input type="checkbox" data-point="4"> <span>Sets a check-in schedule with a net control and backup</span></label></li>
+          <li><label><input type="checkbox" data-point="5"> <span>Accounts for hilly terrain with relays or high-ground stations</span></label></li>
+          <li><label><input type="checkbox" data-point="6"> <span>Sets simple radio rules including priority for emergencies and no sensitive information on air</span></label></li>
+          <li><label><input type="checkbox" data-point="7"> <span>Includes regular practice</span></label></li>
+        </ul>
+        <p class="mono small" data-scen-score></p>
+      </div>
+      <script type="application/json" class="scen-data">{"ask": "Write a PACE plan, a check-in schedule and the rules you\u0027ll give everyone.", "points": ["Has four distinct layers (primary, alternate, contingency, emergency)", "Assigns specific channels and backups", "Uses the ham operator as a relay to outside help or ARES", "Includes a non-radio fallback (runner, meeting point, visual signals)", "Sets a check-in schedule with a net control and backup", "Accounts for hilly terrain with relays or high-ground stations", "Sets simple radio rules including priority for emergencies and no sensitive information on air", "Includes regular practice"], "setup": "You\u0027re organizing communications for 12 households on two rural roads near Decorah after a derecho showed how fast cell service fails. People have a mix of gear: most have phones, five households have FRS/GMRS handhelds, one neighbor is a licensed General-class ham with a base station, and the church 2 miles away has a generator. The terrain is hilly with wooded valleys.", "title": "Writing the neighborhood PACE plan"}</script>
+    </div>
+    <div class="panel scenario" data-s="1" data-points="7">
+      <h3><span class="scen-num">S2</span>Passing the medical message</h3>
+      <div class="scen-setup"><p>During a flood in Cedar Rapids, you're at a shelter as a volunteer radio operator. The shelter nurse hands you a note: "Need 2 more cots and insulin for a diabetic patient, Mrs. Garcia, age 74, Humalog, ASAP, also we're running low on bottled water maybe 1 day left." You need to send it to the county EOC over a busy net.</p></div>
+      <div class="scen-ask"><strong class="label">Your task</strong><p>Rewrite the message for clear radio transmission and describe how you'll send it on the net.</p></div>
+      <label class="screen-only scen-label" for="s1-ans">Your answer</label>
+      <textarea class="scen-answer screen-only" id="s1-ans" rows="6" placeholder="Write your plan, step by step. Be specific: who, what, in what order, and why."></textarea>
+      <div class="print-only answer-lines" aria-hidden="true"></div>
+      <div class="scen-buttons screen-only">
+        <button type="button" class="btn btn-primary" data-reveal>Reveal model answer</button>
+        <button type="button" class="btn" data-copy title="Copies the problem, your answer and the grading points so you can paste them into an AI chat while online">Copy for AI coach</button>
+      </div>
+      <div class="model course-answer" hidden>
+        <h4 class="green">Model answer</h4>
+        <p><strong>Rewritten message (short, prioritized, in plain language, minimum personal info on the air):</strong></p>
+<p>"PRIORITY. From: Westside Shelter (or the shelter's name). To: County EOC. Request one: insulin, Humalog, for one adult patient, needed within 4 hours. Request two: two cots. Request three: bottled water, current supply 1 day for 85 people. Point of contact: shelter nurse [name], at the shelter. Time: 1430."</p>
+<p><strong>Why:</strong> priority first, then the most urgent need. Patient's full name and age don't need to go over open air; the EOC can get details by phone or runner. Numbers are specific. Use a standard form (like the ICS-213 general message form) if the net uses it.</p>
+<p><strong>Sending it on the net:</strong></p>
+<ol>
+<li>Listen for a break; when net control asks for traffic, check in: "Net control, this is [call sign], Westside Shelter, with one priority message for the EOC."</li>
+<li>Wait to be called. Read the message at a pace slow enough to write down. Spell unusual words using the phonetic alphabet (Humalog: Hotel Uniform Mike Alpha Lima Oscar Golf).</li>
+<li>Ask for a readback of key items, or confirm the receiving station says "Roger, copied."</li>
+<li>Log the time sent and who received it.</li>
+</ol>
+        <h4 class="amber">Self-grade: did your plan…</h4>
+        <ul class="rubric">
+          <li><label><input type="checkbox" data-point="0"> <span>Puts the priority and most urgent need first</span></label></li>
+          <li><label><input type="checkbox" data-point="1"> <span>Uses specific numbers and a needed-by time</span></label></li>
+          <li><label><input type="checkbox" data-point="2"> <span>Leaves out unnecessary personal details on the open air</span></label></li>
+          <li><label><input type="checkbox" data-point="3"> <span>Checks in with net control and waits to be called</span></label></li>
+          <li><label><input type="checkbox" data-point="4"> <span>Spells unusual words phonetically</span></label></li>
+          <li><label><input type="checkbox" data-point="5"> <span>Confirms receipt (readback or acknowledgment)</span></label></li>
+          <li><label><input type="checkbox" data-point="6"> <span>Logs the message</span></label></li>
+        </ul>
+        <p class="mono small" data-scen-score></p>
+      </div>
+      <script type="application/json" class="scen-data">{"ask": "Rewrite the message for clear radio transmission and describe how you\u0027ll send it on the net.", "points": ["Puts the priority and most urgent need first", "Uses specific numbers and a needed-by time", "Leaves out unnecessary personal details on the open air", "Checks in with net control and waits to be called", "Spells unusual words phonetically", "Confirms receipt (readback or acknowledgment)", "Logs the message"], "setup": "During a flood in Cedar Rapids, you\u0027re at a shelter as a volunteer radio operator. The shelter nurse hands you a note: \"Need 2 more cots and insulin for a diabetic patient, Mrs. Garcia, age 74, Humalog, ASAP, also we\u0027re running low on bottled water maybe 1 day left.\" You need to send it to the county EOC over a busy net.", "title": "Passing the medical message"}</script>
+    </div>
+  </section>
+
+  <section class="drills" aria-labelledby="drill-h">
+    <h2 id="drill-h">Field drills</h2>
+    <p class="small">Do these for real. Tick each one when you have done it at least once.</p>
+    <ul class="rubric">
+      <li><label><input type="checkbox" data-drill="0"> <span><p>Study for and pass the Technician ham license exam. It's 35 questions; many people pass after a few weeks of study.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="1"> <span><p>Check in to your county ARES net or a local repeater net once a week for a month.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="2"> <span><p>Run a family radio drill: two people walk in different directions with FRS/GMRS radios and note where they lose contact. Mark it on a map.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="3"> <span><p>Memorize the NATO phonetic alphabet (Alpha, Bravo, Charlie...).</p></span></label></li>
+    </ul>
+  </section>
+
+  <section class="print-only answer-key">
+    <h2>Answer key</h2>
+    <ol><li><strong>C.</strong> Listening first prevents you from stepping on someone else, possibly an emergency in progress. Listen, then key up, pause a half second, and speak.</li><li><strong>B.</strong> 146.520 MHz is the 2-meter calling frequency. 162.550 is a weather radio channel; 462.675 is GMRS channel 20; 27.185 is CB channel 19.</li><li><strong>C.</strong> CTCSS and DCS tones just mute traffic without the matching tone on your end. They provide zero privacy. Never say anything you wouldn&#39;t want a stranger to hear.</li><li><strong>B.</strong> &#39;Who you&#39;re calling, this is who you are&#39; lets the other station know the message is for them before you start.</li><li><strong>A.</strong> Nets keep busy channels orderly in an emergency. Net control takes check-ins, assigns traffic and keeps a log. ARES groups run practice nets regularly.</li><li><strong>D.</strong> FCC rules (47 CFR 97.403) allow any means necessary to communicate in an immediate emergency when normal communication isn&#39;t available. It&#39;s not a loophole for regular use.</li><li><strong>C.</strong> A PACE plan lists four ways to communicate, in order. If cell texting fails, everyone knows to try GMRS, then a ham relay, then a physical meeting point, for example.</li><li><strong>B.</strong> VHF and UHF radios mostly work by line of sight. Height and a good antenna make a bigger difference than power. A relay station or repeater in the middle can bridge the gap.</li></ol>
+  </section>
+
+  <section class="print-only terms">
+    <h2>Terms used</h2>
+    <dl><dt>FRS</dt><dd>Family Radio Service. License-free walkie-talkies on 22 shared channels.</dd><dt>GMRS</dt><dd>General Mobile Radio Service. Higher-power radios on the FRS channels that need a simple FCC license.</dd><dt>ARES</dt><dd>Amateur Radio Emergency Service. Volunteer ham radio operators who help with emergency communications.</dd><dt>NOAA weather radio</dt><dd>A government radio service that broadcasts weather alerts around the clock on 7 VHF frequencies.</dd><dt>repeater</dt><dd>A radio on a tower that rebroadcasts signals so radios can reach much farther.</dd></dl>
+  </section>
+
+  <section class="sources">
+    <h2>Sources and further reading</h2>
+    <ul>
+      <li><a href="https://www.fcc.gov/wireless/bureau-divisions/mobility-division/general-mobile-radio-service-gmrs" rel="noopener">FCC: General Mobile Radio Service (GMRS)</a><span class="print-only url"> https://www.fcc.gov/wireless/bureau-divisions/mobility-division/general-mobile-radio-service-gmrs</span> <span class="dim">(Public domain (US government))</span></li>
+      <li><a href="https://www.fcc.gov/wireless/bureau-divisions/mobility-division/family-radio-service-frs" rel="noopener">FCC: Family Radio Service (FRS)</a><span class="print-only url"> https://www.fcc.gov/wireless/bureau-divisions/mobility-division/family-radio-service-frs</span> <span class="dim">(Public domain (US government))</span></li>
+      <li><a href="https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-E/section-97.403" rel="noopener">47 CFR 97.403: Safety of life and protection of property</a><span class="print-only url"> https://www.ecfr.gov/current/title-47/chapter-I/subchapter-D/part-97/subpart-E/section-97.403</span> <span class="dim">(Public domain (US government))</span></li>
+      <li><a href="https://www.arrl.org/getting-licensed" rel="noopener">ARRL: Getting Licensed</a><span class="print-only url"> https://www.arrl.org/getting-licensed</span> <span class="dim">(Public information (cited, not copied))</span></li>
+      <li><a href="https://www.arrl-iowa.org/" rel="noopener">ARRL Iowa Section</a><span class="print-only url"> https://www.arrl-iowa.org/</span> <span class="dim">(Public information (cited, not copied))</span></li>
+    </ul>
+  </section>
+</article>
+
+<nav class="chapter-nav screen-only" aria-label="Chapters">
+<a class="btn" href="../../course/sanitation-disease/">← Sanitation and disease prevention</a>  <a class="btn" href="../../course/">All chapters</a>
+<a class="btn btn-primary" href="../../course/leadership-groups/">Leadership and group dynamics →</a></nav>
+<script type="application/json" id="page-terms">{"ARES": "Amateur Radio Emergency Service. Volunteer ham radio operators who help with emergency communications.", "FRS": "Family Radio Service. License-free walkie-talkies on 22 shared channels.", "GMRS": "General Mobile Radio Service. Higher-power radios on the FRS channels that need a simple FCC license.", "NOAA weather radio": "A government radio service that broadcasts weather alerts around the clock on 7 VHF frequencies.", "repeater": "A radio on a tower that rebroadcasts signals so radios can reach much farther."}</script>
+</main>
+<footer class="foot wrap">
+  <p class="disclaimer"><strong>Educational content only.</strong> Not a substitute for professional medical, legal or emergency guidance. Always follow official instructions during an emergency. In danger, call 911.</p>
+  <p class="foot-links"><a href="../../about/">About and sources</a> <a href="../../glossary/">Glossary</a> <a href="../../course/">Training course</a> <a href="../../manuals/">Manuals</a> <a href="../../library/">Free library</a> <a href="../../vehicles/">My vehicles</a> <a href="../../offline/">Offline settings</a> <a href="../../print/binder/">Print binder</a></p>
+  <p class="build">Build 2026-11-29 18:54 UTC</p>
+</footer>
+<nav class="tabbar" aria-label="Main">
+  <a href="../../" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-home"/></svg>Home</a>
+  <a href="../../search/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-search"/></svg>Search</a>
+  <a href="../../course/" aria-current="page"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-train"/></svg>Train</a>
+  <a href="../../map/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-map"/></svg>Map</a>
+  <a href="../../tools/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-tools"/></svg>Tools</a>
+  <a href="../../status/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-status"/></svg>Status</a>
+</nav>
+<div class="popover" id="term-pop" role="dialog" aria-modal="false" hidden>
+  <div class="popover-head"><strong id="term-pop-title"></strong><button type="button" class="icon-btn" id="term-pop-close" aria-label="Close definition"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-close"/></svg></button></div>
+  <p id="term-pop-body"></p>
+  <a href="../../glossary/" class="small">Open glossary</a>
+</div>
+<div class="toast" id="update-toast" hidden><span>Update ready.</span> <button type="button" id="update-reload">Reload</button></div>
+<script src="../../js/region.js" defer></script>
+<script src="../../js/store.js" defer></script>
+<script src="../../js/course.js" defer></script>
+<script src="../../js/app.js" defer></script>
+</body>
+</html>

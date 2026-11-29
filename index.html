@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Handcrank</title>
+<meta name="description" content="Offline preparedness field guide that adapts to your state.">
+<meta name="theme-color" content="#131211">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Handcrank">
+<link rel="apple-touch-startup-image" href="./splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="./splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="./splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="./splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="./splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="./splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="./splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="./splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<script>try{var t=localStorage.getItem("ir-theme");if(t)document.documentElement.dataset.theme=t;if(t==="light")document.querySelector('meta[name="theme-color"]').content="#f7f4ef";}catch(e){}</script>
+<link rel="stylesheet" href="./css/app.css">
+<link rel="stylesheet" href="./css/print.css" media="print">
+</head>
+<body data-root="./" data-built="2026-11-29T18:54:24+00:00">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Handcrank home"><svg class="ico brand-mark" aria-hidden="true"><use href="./icons/sprite.svg#i-mark"/></svg><span>Handcrank</span></a>
+  <div class="topbar-right">
+    <a class="region-chip mono" id="region-chip" href="./region/" aria-label="Your state (change)" title="Your state">IA</a>
+    <span class="net" id="net" role="status" aria-live="polite">ONLINE</span>
+    <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><svg class="ico i-sun" aria-hidden="true"><use href="./icons/sprite.svg#i-sun"/></svg><svg class="ico i-moon" aria-hidden="true"><use href="./icons/sprite.svg#i-moon"/></svg></button>
+  </div>
+</header>
+<main id="main" class="wrap">
+<section class="hero">
+  <p class="kicker">Field guide · Works offline</p>
+  <h1>Be ready when the grid is down.</h1>
+  <p class="lead">Plain-English preparedness guides that adapt to where you live and keep working with no signal. Save everything to this phone before you need it.</p>
+  <form class="searchbar" action="./search/" method="get" role="search">
+    <label class="sr" for="home-q">Search all topics</label>
+    <span class="search-field"><svg class="ico" aria-hidden="true"><use href="./icons/sprite.svg#i-search"/></svg><input id="home-q" name="q" type="search" placeholder="Water, tornado, CO…" autocomplete="off"></span>
+    <button type="submit">Search</button>
+  </form>
+  <div class="readouts">
+    <a class="readout" href="./offline/"><span>OFFLINE PACK</span><strong class="mono" id="pack-status">CHECKING…</strong></a>
+    <a class="readout" href="./status/"><span>THREAT LEVEL</span><strong class="mono dim" id="level-status">NOT SET</strong></a>
+    <a class="readout" href="./tools/#pantry"><span>EXPIRING ≤30D</span><strong class="mono green" id="exp-status">0</strong></a>
+  </div>
+</section>
+
+<section id="home-household" hidden>
+<h2 class="section-title">For your household</h2>
+<p class="small dim" id="home-hh-line"></p>
+<ul class="grid" id="home-hh-cards"></ul>
+</section>
+<script type="application/json" id="household-rules">[{"label": "Your flock", "topics": [{"key": "backyard-flock", "summary": "Laying hens turn scraps and bugs into eggs when stores run short, but only if you can keep them fed, watered, warm, safe from predators and healthy. Plan feed, water and winter care before you need them.", "title": "Keeping a backyard flock through a crisis", "url": "t/backyard-flock/"}, {"key": "preserving-eggs", "summary": "Hens lay most in spring and summer and little in winter. Freezing is the safest way to save a surplus. Water glassing in lime is a traditional method that is not lab tested, so use only perfect eggs and cook them well.", "title": "Preserving eggs without a fridge", "url": "t/preserving-eggs/"}], "when": "hens"}, {"label": "Your garden", "topics": [{"key": "urban-garden", "summary": "A small yard will not replace the grocery store, but planted for calories and nutrition, extended into spring and fall, and kept from seed you save, it can stretch your stored food through a long crisis. Test city soil for lead first.", "title": "Growing food in a city yard", "url": "t/urban-garden/"}, {"key": "seed-saving", "summary": "Save seed from open-pollinated beans, peas, lettuce, tomatoes and peppers. Dry it well and store it cool and dry, and you can replant every year without a store.", "title": "Saving seeds", "url": "t/seed-saving/"}, {"key": "home-canning-safety", "summary": "Low-acid foods must be pressure canned. Use tested recipes and adjust for altitude, because botulism is invisible and deadly.", "title": "Home canning safety", "url": "t/home-canning-safety/"}], "when": "garden"}, {"label": "Your rain barrels", "topics": [{"key": "rainwater-harvesting", "summary": "A roof sheds about 600 gallons for every inch of rain on 1,000 square feet. Rainwater is great for gardens, hens, flushing and washing. To drink it, filter it and then boil or disinfect it, because roofs carry bird droppings and chemicals.", "title": "Collecting and using rainwater", "url": "t/rainwater-harvesting/"}, {"key": "disinfect-water-bleach", "summary": "Plain, unscented household bleach, or dry pool shock (calcium hypochlorite) that keeps for years, makes clear water safe to drink in 30 minutes when you cannot boil it.", "title": "Disinfecting water with bleach", "url": "t/disinfect-water-bleach/"}], "when": "rain"}, {"label": "Your gas stove", "topics": [{"key": "cooking-without-power", "summary": "Most gas stovetops still work in a power outage if you light the burner with a match. Gas ovens usually do not. Never use a stove or oven to heat the house, and keep backup cooking that works if the gas stops too.", "title": "Cooking when the power is out", "url": "t/cooking-without-power/"}, {"key": "carbon-monoxide", "summary": "CO is invisible and odorless and kills people every Iowa winter and every outage. Run generators and grills outside only, and have working CO alarms.", "title": "Carbon monoxide safety", "url": "t/carbon-monoxide/"}], "when": "gas"}, {"label": "Your electric stove", "topics": [{"key": "cooking-without-power", "summary": "Most gas stovetops still work in a power outage if you light the burner with a match. Gas ovens usually do not. Never use a stove or oven to heat the house, and keep backup cooking that works if the gas stops too.", "title": "Cooking when the power is out", "url": "t/cooking-without-power/"}, {"key": "fridge-outage", "summary": "Keep the doors shut. A closed fridge stays safe about 4 hours, a full freezer about 48. When in doubt, throw it out.", "title": "Keeping food safe when the power goes out", "url": "t/fridge-outage/"}], "when": "electric"}, {"label": "Your neighborhood", "topics": [{"key": "city-neighborhood", "summary": "City households have close neighbors, more services and more people competing for the same water, food and fuel. Stay quiet about what you have, generous with what you can share, and organized with the people on your block.", "title": "Riding out a crisis in a city neighborhood", "url": "t/city-neighborhood/"}, {"key": "neighborhood-plan", "summary": "Neighbors are the first responders in any disaster. Meet, map who needs help and who has what, and agree on how you will check on each other.", "title": "Neighborhood plan", "url": "t/neighborhood-plan/"}, {"key": "home-security", "summary": "Most break-ins are crimes of opportunity. Strong doors, good lighting, quiet habits and watchful neighbors stop most of them, in good times and bad.", "title": "Home security", "url": "t/home-security/"}], "when": "city"}, {"label": "Living rural", "topics": [{"key": "neighborhood-plan", "summary": "Neighbors are the first responders in any disaster. Meet, map who needs help and who has what, and agree on how you will check on each other.", "title": "Neighborhood plan", "url": "t/neighborhood-plan/"}, {"key": "fuel-storage", "summary": "Store gasoline in approved containers outside the house, add stabilizer, and rotate it. Never store fuel in a basement or near a flame or furnace.", "title": "Storing fuel safely", "url": "t/fuel-storage/"}, {"key": "finding-water", "summary": "Your home already holds safe water in the water heater, pipes and ice. Outdoor water must always be treated.", "title": "Finding water in an emergency", "url": "t/finding-water/"}], "when": "rural"}, {"label": "Your well", "topics": [{"key": "generator-safety", "summary": "Run generators outdoors, 20+ feet from the house. Never plug one into a wall outlet. Backfeeding can kill line workers and neighbors.", "title": "Generator safety and backfeed", "url": "t/generator-safety/"}, {"key": "water-storage", "summary": "Store at least 1 gallon per person per day, enough for 2 weeks at home, in clean food-grade containers.", "title": "Storing water at home", "url": "t/water-storage/"}], "when": "well"}, {"label": "Your generator", "topics": [{"key": "generator-safety", "summary": "Run generators outdoors, 20+ feet from the house. Never plug one into a wall outlet. Backfeeding can kill line workers and neighbors.", "title": "Generator safety and backfeed", "url": "t/generator-safety/"}, {"key": "fuel-storage", "summary": "Store gasoline in approved containers outside the house, add stabilizer, and rotate it. Never store fuel in a basement or near a flame or furnace.", "title": "Storing fuel safely", "url": "t/fuel-storage/"}], "when": "generator"}, {"label": "Your solar", "topics": [{"key": "solar-basics", "summary": "Most rooftop solar shuts off in a blackout unless it has a battery. A small portable panel can keep phones, radios and lights charged.", "title": "Solar power basics for outages", "url": "t/solar-basics/"}, {"key": "batteries", "summary": "Small batteries keep phones, radios and lights running through most outages. Know how to size them, store them and avoid lithium fires.", "title": "Batteries, power banks and power stations", "url": "t/batteries/"}], "when": "solar"}]</script>
+
+<h2 class="section-title">Training course</h2>
+<ul class="grid">
+  <li><a class="card" href="./course/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-train"/></svg></span>
+    <span class="card-title">Train from recruit to ready<span class="dim block small">Chapters from basic to advanced, each with a quiz, scenarios with model answers, and real-world drills. Progress stays on this phone.</span></span>
+    <svg class="ico chev" aria-hidden="true"><use href="./icons/sprite.svg#i-chev"/></svg>
+  </a></li>
+</ul>
+
+<h2 class="section-title">Your gear</h2>
+<ul class="grid">
+  <li id="home-hh-setup"><a class="card" href="./tools/#household">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-shelter"/></svg></span>
+    <span class="card-title">My household<span class="dim block small" id="home-hh-setup-text">Hens, a garden, rain barrels, a gas stove, city or country? Tell the app and it fits the checklist and guides to your home. Stays on this phone.</span></span>
+    <svg class="ico chev" aria-hidden="true"><use href="./icons/sprite.svg#i-chev"/></svg>
+  </a></li>
+  <li><a class="card" href="./manuals/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-manual"/></svg></span>
+    <span class="card-title">Manuals<span class="dim block small">Type any generator, radio or filter. The app finds its manual and keeps it on this phone for offline use.</span></span>
+    <svg class="ico chev" aria-hidden="true"><use href="./icons/sprite.svg#i-chev"/></svg>
+  </a></li>
+  <li><a class="card" href="./library/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-manual"/></svg></span>
+    <span class="card-title">Free library<span class="dim block small">Public domain survival manuals, plus where to download offline Wikipedia, medical wikis, repair guides and maps for free.</span></span>
+    <svg class="ico chev" aria-hidden="true"><use href="./icons/sprite.svg#i-chev"/></svg>
+  </a></li>
+  <li><a class="card" href="./vehicles/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-vehicles"/></svg></span>
+    <span class="card-title">My vehicles<span class="dim block small">Enter a VIN for specs and recalls, and keep fluids, tire sizes, part numbers and weak spots for each vehicle offline.</span></span>
+    <svg class="ico chev" aria-hidden="true"><use href="./icons/sprite.svg#i-chev"/></svg>
+  </a></li>
+</ul>
+
+<h2 class="section-title">Areas</h2>
+<ul class="grid">
+  <li><a class="card" href="./a/mindset/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-mindset"/></svg></span>
+    <span class="card-title">Mindset and training</span>
+    <span class="card-meta">8</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/water/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-water"/></svg></span>
+    <span class="card-title">Water</span>
+    <span class="card-meta">7</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/food/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-food"/></svg></span>
+    <span class="card-title">Food</span>
+    <span class="card-meta">9</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/medical/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-medical"/></svg></span>
+    <span class="card-title">Medical</span>
+    <span class="card-meta">13</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/shelter/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-shelter"/></svg></span>
+    <span class="card-title">Shelter and heat</span>
+    <span class="card-meta">4</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/power/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-power"/></svg></span>
+    <span class="card-title">Power</span>
+    <span class="card-meta">4</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/comms/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-comms"/></svg></span>
+    <span class="card-title">Comms</span>
+    <span class="card-meta">4</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/fieldcraft/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-fieldcraft"/></svg></span>
+    <span class="card-title">Camp and field skills</span>
+    <span class="card-meta">10</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/navigation/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-navigation"/></svg></span>
+    <span class="card-title">Navigation</span>
+    <span class="card-meta">4</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/hazards/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-hazards"/></svg></span>
+    <span class="card-title">Hazards</span>
+    <span class="card-meta">23</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/community/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-community"/></svg></span>
+    <span class="card-title">Security and community</span>
+    <span class="card-meta">8</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/vehicles/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-vehicles"/></svg></span>
+    <span class="card-title">Vehicles and tools</span>
+    <span class="card-meta">6</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/rebuild/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-rebuild"/></svg></span>
+    <span class="card-title">Rebuilding skills</span>
+    <span class="card-meta">3</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/ag/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-ag"/></svg></span>
+    <span class="card-title">Livestock and ag</span>
+    <span class="card-meta">2</span>
+    <span class="sr">topics</span>
+  </a></li>
+  <li><a class="card" href="./a/official/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-official"/></svg></span>
+    <span class="card-title">Legal and official</span>
+    <span class="card-meta">2</span>
+    <span class="sr">topics</span>
+  </a></li>
+</ul>
+
+<h2 class="section-title">Where you live</h2>
+<ul class="grid" id="home-region">
+  <li><a class="card" id="home-region-guide" href="./regions/midwest/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-hazards"/></svg></span>
+    <span class="card-title"><span id="home-region-name">Midwest</span> guide<span class="dim block small">The hazards that matter most here, climate, and dangerous snakes and wildlife.</span></span>
+    <svg class="ico chev" aria-hidden="true"><use href="./icons/sprite.svg#i-chev"/></svg>
+  </a></li>
+  <li><a class="card" id="home-state-pack" href="./states/ia/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-state"/></svg></span>
+    <span class="card-title"><span id="home-state-name">Iowa</span> pack<span class="dim block small" id="home-state-blurb">Local hazards, contacts, regulations and data.</span></span>
+    <svg class="ico chev" aria-hidden="true"><use href="./icons/sprite.svg#i-chev"/></svg>
+  </a></li>
+  <li><a class="card" href="./region/">
+    <span class="card-icon" aria-hidden="true"><svg class="ico"><use href="./icons/sprite.svg#i-navigation"/></svg></span>
+    <span class="card-title">Change your state<span class="dim block small" id="home-region-hint">Showing Iowa. Pick your own state so the guides match where you live.</span></span>
+    <svg class="ico chev" aria-hidden="true"><use href="./icons/sprite.svg#i-chev"/></svg>
+  </a></li>
+</ul>
+</main>
+<footer class="foot wrap">
+  <p class="disclaimer"><strong>Educational content only.</strong> Not a substitute for professional medical, legal or emergency guidance. Always follow official instructions during an emergency. In danger, call 911.</p>
+  <p class="foot-links"><a href="./about/">About and sources</a> <a href="./glossary/">Glossary</a> <a href="./course/">Training course</a> <a href="./manuals/">Manuals</a> <a href="./library/">Free library</a> <a href="./vehicles/">My vehicles</a> <a href="./offline/">Offline settings</a> <a href="./print/binder/">Print binder</a></p>
+  <p class="build">Build 2026-11-29 18:54 UTC</p>
+</footer>
+<nav class="tabbar" aria-label="Main">
+  <a href="./" aria-current="page"><svg class="ico" aria-hidden="true"><use href="./icons/sprite.svg#i-home"/></svg>Home</a>
+  <a href="./search/" ><svg class="ico" aria-hidden="true"><use href="./icons/sprite.svg#i-search"/></svg>Search</a>
+  <a href="./course/" ><svg class="ico" aria-hidden="true"><use href="./icons/sprite.svg#i-train"/></svg>Train</a>
+  <a href="./map/" ><svg class="ico" aria-hidden="true"><use href="./icons/sprite.svg#i-map"/></svg>Map</a>
+  <a href="./tools/" ><svg class="ico" aria-hidden="true"><use href="./icons/sprite.svg#i-tools"/></svg>Tools</a>
+  <a href="./status/" ><svg class="ico" aria-hidden="true"><use href="./icons/sprite.svg#i-status"/></svg>Status</a>
+</nav>
+<div class="popover" id="term-pop" role="dialog" aria-modal="false" hidden>
+  <div class="popover-head"><strong id="term-pop-title"></strong><button type="button" class="icon-btn" id="term-pop-close" aria-label="Close definition"><svg class="ico" aria-hidden="true"><use href="./icons/sprite.svg#i-close"/></svg></button></div>
+  <p id="term-pop-body"></p>
+  <a href="./glossary/" class="small">Open glossary</a>
+</div>
+<div class="toast" id="update-toast" hidden><span>Update ready.</span> <button type="button" id="update-reload">Reload</button></div>
+<script src="./js/region.js" defer></script>
+<script src="./js/store.js" defer></script><script src="./js/home-region.js" defer></script><script src="./js/household.js" defer></script><script src="./js/home-household.js" defer></script><script src="./js/app.js" defer></script>
+</body>
+</html>

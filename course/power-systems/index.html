@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Off-grid power · Training course · Handcrank</title>
+<meta name="description" content="Sizing generators, batteries and solar for what you actually need, and doing it safely.">
+<meta name="theme-color" content="#131211">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Handcrank">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<script>try{var t=localStorage.getItem("ir-theme");if(t)document.documentElement.dataset.theme=t;if(t==="light")document.querySelector('meta[name="theme-color"]').content="#f7f4ef";}catch(e){}</script>
+<link rel="stylesheet" href="../../css/app.css">
+<link rel="stylesheet" href="../../css/print.css" media="print">
+</head>
+<body data-root="../../" data-built="2026-11-29T18:54:24+00:00">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="../../" aria-label="Handcrank home"><svg class="ico brand-mark" aria-hidden="true"><use href="../../icons/sprite.svg#i-mark"/></svg><span>Handcrank</span></a>
+  <div class="topbar-right">
+    <a class="region-chip mono" id="region-chip" href="../../region/" aria-label="Your state (change)" title="Your state">IA</a>
+    <span class="net" id="net" role="status" aria-live="polite">ONLINE</span>
+    <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><svg class="ico i-sun" aria-hidden="true"><use href="../../icons/sprite.svg#i-sun"/></svg><svg class="ico i-moon" aria-hidden="true"><use href="../../icons/sprite.svg#i-moon"/></svg></button>
+  </div>
+</header>
+<main id="main" class="wrap">
+<div class="page-head">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../../">Home</a><span class="sep" aria-hidden="true">/</span><a href="../../course/">Course</a><span class="sep" aria-hidden="true">/</span><span>Level 2 · Core skills</span>
+  </nav>
+  <div class="topic-actions"><button type="button" class="btn btn-ghost" data-print aria-label="Print or save as PDF"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-print"/></svg><span class="small">Print</span></button></div>
+</div>
+<article class="topic chapter" id="chapter" data-chapter="power-systems" data-pass="80" data-quiz-count="8" data-scen-count="2">
+  <header class="topic-head">
+    <p class="kicker">Chapter 2.6 · Rank OPERATOR</p>
+    <h1>Off-grid power</h1>
+    <p class="lead">Sizing generators, batteries and solar for what you actually need, and doing it safely.</p>
+    <p class="meta"><span class="tag">45 min</span><span class="tag">8 questions</span><span class="tag">2 scenarios</span><span>Reviewed 2026-11-28</span></p>
+    <p class="mono small" id="ch-status" role="status" aria-live="polite"></p>
+  </header>
+
+  <section class="panel objectives">
+    <h2>Objectives</h2>
+    <p class="small">By the end of this chapter you should be able to:</p>
+    <ul><li>Do a basic power budget in watts and watt-hours.</li><li>Size a generator for running and starting loads.</li><li>Connect a generator safely and explain why backfeeding kills.</li><li>Choose between portable power stations, batteries and solar for different jobs.</li><li>Store and manage fuel for a long outage.</li></ul>
+    <h3>Read alongside</h3>
+    <ul class="small"><li><a href="../../t/generator-safety/">Generator safety and backfeed</a></li><li><a href="../../t/batteries/">Batteries, power banks and power stations</a></li><li><a href="../../t/solar-basics/">Solar power basics for outages</a></li><li><a href="../../t/carbon-monoxide/">Carbon monoxide safety</a></li></ul>
+  </section>
+
+  <div class="prose"><p>Most power planning goes wrong one of two ways: people buy too little and can't run the well pump, or they buy a huge generator and can't keep it fed. The fix is to start with what you actually need, in numbers.</p>
+<h2 id="watts-and-watt-hours">Watts and watt-hours</h2>
+<ul>
+<li><strong>Watts (W)</strong> measure how fast a device uses power right now.</li>
+<li><strong>Watt-hours (Wh)</strong> measure total energy over time: watts × hours.</li>
+<li><strong>Starting (surge) watts:</strong> motors draw two to three times their running watts for a moment when they start.</li>
+</ul>
+<p>Find watts on the label or in the manual. If only amps are listed, watts ≈ volts × amps (120 V in most outlets).</p>
+<h2 id="a-power-budget">A power budget</h2>
+<p>List what you need, by priority:</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Typical items</th>
+<th>Running W</th>
+<th>Starting W</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Life safety</td>
+<td>Medical devices (CPAP, oxygen concentrator), sump pump, well pump</td>
+<td>40 to 1,000+</td>
+<td>Well and sump pumps 2 to 3×</td>
+</tr>
+<tr>
+<td>Food</td>
+<td>Fridge, freezer</td>
+<td>100 to 200 each</td>
+<td>400 to 800</td>
+</tr>
+<tr>
+<td>Heat</td>
+<td>Gas furnace blower (furnace needs electricity)</td>
+<td>300 to 800</td>
+<td>2×</td>
+</tr>
+<tr>
+<td>Comfort and information</td>
+<td>Lights, fans, phone chargers, radio, TV, router</td>
+<td>5 to 150</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>Then decide what runs <strong>at the same time</strong> and for <strong>how long</strong>.</p>
+<h2 id="generators">Generators</h2>
+<ul>
+<li><strong>Size:</strong> total running watts of what runs at once, plus the starting surge of the biggest motor.</li>
+<li><strong>Inverter generators</strong> are quieter, more fuel efficient and safe for electronics, but usually smaller.</li>
+<li><strong>Connection:</strong> a <button type="button" class="term" data-term="transfer switch">transfer switch</button> or interlock installed by a licensed electrician lets you power house circuits safely. Otherwise, use heavy-duty outdoor cords to each appliance.</li>
+</ul>
+<aside class="callout callout-danger" role="note"><span class="callout-label">DANGER</span><p>Never <button type="button" class="term" data-term="backfeed">backfeed</button> a house through an outlet with a "suicide cord" (double-male plug). It can electrocute utility line workers and neighbors, and it can burn your house down. It is also illegal.</p></aside>
+
+<ul>
+<li><strong>Location:</strong> outside only, at least 20 feet from the house, exhaust away from openings. Never in a garage, basement, porch or crawl space.</li>
+<li><strong>Fuel:</strong> a mid-size portable burns roughly 0.2 to 0.5 gallons per hour depending on load. Store gasoline in approved cans, with stabilizer, away from the house; rotate it into your car every few months.</li>
+</ul>
+<h2 id="batteries-and-power-stations">Batteries and power stations</h2>
+<p>Lithium power stations (with built-in inverters) and simple USB power banks are quiet and fume-free, so they're safe indoors. They are ideal for phones, lights, radios, fans and CPAP machines. Their limit is capacity: a 1,000 Wh unit runs a 100 W load for about 8 to 9 hours.</p>
+<p>Lead-acid deep-cycle batteries are cheaper per <button type="button" class="term" data-term="watt-hour">watt-hour</button> but heavy, should not be drained below about half, and some types vent hydrogen while charging (ventilate them).</p>
+<h2 id="solar">Solar</h2>
+<p>A solar panel's watt rating is what it makes in perfect full sun. Real daily output is the rating times the number of <strong>peak sun hours</strong>: in Iowa, roughly 4 to 5 in summer and 2 to 3 in winter. So a 200 W panel might give 800 to 1,000 Wh on a good summer day and a few hundred in December.</p>
+<p>Solar pairs best with batteries, to recharge a power station or a battery bank for small loads. Running a whole house on solar during an outage needs a grid-tied system with batteries and special equipment designed to "island" safely; most grid-tied solar systems shut off during an outage on purpose.</p>
+<h2 id="strategy-for-a-long-outage">Strategy for a long outage</h2>
+<ul>
+<li>Run the generator in <strong>blocks</strong>: fridge and freezer a few hours on, a few off, kept closed in between.</li>
+<li>Charge everything (power stations, phones, lights) while it runs.</li>
+<li>Turn off what you don't need: phantom loads add up.</li>
+<li>Keep CO alarms working, and refuel only with the engine off and cool.</li>
+</ul></div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-h">
+    <h2 id="quiz-h">Quiz</h2>
+    <p class="small screen-only">Pick one answer for each question, then check. You need 80% to pass. Every answer comes with an explanation.</p>
+    <form id="quiz-form">
+      <fieldset class="q" data-q="0" data-answer="2">
+        <legend><span class="mono dim small">Q1</span> A 100-watt device running for 5 hours uses how much energy?</legend>
+        <label class="choice"><input type="radio" name="q0" value="0"> <span><span class="print-only">A. </span>20 watt-hours</span></label>
+        <label class="choice"><input type="radio" name="q0" value="1"> <span><span class="print-only">B. </span>105 watt-hours</span></label>
+        <label class="choice"><input type="radio" name="q0" value="2"> <span><span class="print-only">C. </span>500 watt-hours</span></label>
+        <label class="choice"><input type="radio" name="q0" value="3"> <span><span class="print-only">D. </span>100 watt-hours</span></label>
+        <div class="why" hidden><p>Watts are the rate; watt-hours are the total. 100 W × 5 h = 500 Wh. A 1,000 Wh power station could run it for about 8 to 9 hours after inverter losses.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="1" data-answer="0">
+        <legend><span class="mono dim small">Q2</span> Why does a refrigerator need a bigger generator than its label &#39;running watts&#39; suggests?</legend>
+        <label class="choice"><input type="radio" name="q1" value="0"> <span><span class="print-only">A. </span>Its compressor motor draws two to three times as much power for a second or two when it starts</span></label>
+        <label class="choice"><input type="radio" name="q1" value="1"> <span><span class="print-only">B. </span>Fridges are inefficient</span></label>
+        <label class="choice"><input type="radio" name="q1" value="2"> <span><span class="print-only">C. </span>Generators lose power in the cold</span></label>
+        <label class="choice"><input type="radio" name="q1" value="3"> <span><span class="print-only">D. </span>It doesn&#39;t</span></label>
+        <div class="why" hidden><p>Motors (fridges, freezers, well pumps, furnace blowers, sump pumps) have a starting or surge load. Size the generator so it can handle the biggest starting load plus everything else that's running.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="2" data-answer="0">
+        <legend><span class="mono dim small">Q3</span> What is backfeeding, and why is it dangerous?</legend>
+        <label class="choice"><input type="radio" name="q2" value="0"> <span><span class="print-only">A. </span>Plugging a generator into a house outlet with a double-male cord; it can energize the power lines and electrocute line workers, and start fires</span></label>
+        <label class="choice"><input type="radio" name="q2" value="1"> <span><span class="print-only">B. </span>Feeding solar power to the grid legally</span></label>
+        <label class="choice"><input type="radio" name="q2" value="2"> <span><span class="print-only">C. </span>Charging a battery too fast</span></label>
+        <label class="choice"><input type="radio" name="q2" value="3"> <span><span class="print-only">D. </span>Running a generator backwards</span></label>
+        <div class="why" hidden><p>A generator connected without a transfer switch or interlock can send power out through your meter onto lines that crews believe are dead. It can also overload wiring. Use a transfer switch, an interlock installed by an electrician, or extension cords.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="3" data-answer="3">
+        <legend><span class="mono dim small">Q4</span> Which is the safest way to run a sump pump, fridge and a few lights from a portable generator?</legend>
+        <label class="choice"><input type="radio" name="q3" value="0"> <span><span class="print-only">A. </span>Light-duty indoor cords</span></label>
+        <label class="choice"><input type="radio" name="q3" value="1"> <span><span class="print-only">B. </span>A cord into the dryer outlet</span></label>
+        <label class="choice"><input type="radio" name="q3" value="2"> <span><span class="print-only">C. </span>Running the generator inside the garage with the door up</span></label>
+        <label class="choice"><input type="radio" name="q3" value="3"> <span><span class="print-only">D. </span>Heavy-duty outdoor extension cords from the generator to each appliance, or a transfer switch installed by an electrician</span></label>
+        <div class="why" hidden><p>Rated outdoor cords sized for the load, or a professionally installed transfer switch or interlock, are the safe options.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="4" data-answer="3">
+        <legend><span class="mono dim small">Q5</span> A portable power station (big lithium battery with an inverter) is best for:</legend>
+        <label class="choice"><input type="radio" name="q4" value="0"> <span><span class="print-only">A. </span>Running a well pump all week</span></label>
+        <label class="choice"><input type="radio" name="q4" value="1"> <span><span class="print-only">B. </span>Running central air conditioning for days</span></label>
+        <label class="choice"><input type="radio" name="q4" value="2"> <span><span class="print-only">C. </span>Heating a house</span></label>
+        <label class="choice"><input type="radio" name="q4" value="3"> <span><span class="print-only">D. </span>Quiet, indoor-safe power for small loads like phones, lights, CPAP machines, radios and fans</span></label>
+        <div class="why" hidden><p>They produce no fumes and can be used indoors, but their capacity is limited. Recharge them from a generator, a car or solar panels.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="5" data-answer="3">
+        <legend><span class="mono dim small">Q6</span> How should you store gasoline for a generator?</legend>
+        <label class="choice"><input type="radio" name="q5" value="0"> <span><span class="print-only">A. </span>In milk jugs in the basement</span></label>
+        <label class="choice"><input type="radio" name="q5" value="1"> <span><span class="print-only">B. </span>Untreated for years</span></label>
+        <label class="choice"><input type="radio" name="q5" value="2"> <span><span class="print-only">C. </span>In the house near the furnace</span></label>
+        <label class="choice"><input type="radio" name="q5" value="3"> <span><span class="print-only">D. </span>In approved containers, outside the living space, with fuel stabilizer, rotated every few months</span></label>
+        <div class="why" hidden><p>Untreated gas goes stale in months, gumming up carburetors. Stabilizer extends that to around a year or more. Store it in a detached shed or well-ventilated area away from ignition sources.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="6" data-answer="0">
+        <legend><span class="mono dim small">Q7</span> What&#39;s the most important thing to install in the house when you use a generator?</legend>
+        <label class="choice"><input type="radio" name="q6" value="0"> <span><span class="print-only">A. </span>Working battery carbon monoxide alarms</span></label>
+        <label class="choice"><input type="radio" name="q6" value="1"> <span><span class="print-only">B. </span>A thermostat</span></label>
+        <label class="choice"><input type="radio" name="q6" value="2"> <span><span class="print-only">C. </span>A surge protector</span></label>
+        <label class="choice"><input type="radio" name="q6" value="3"> <span><span class="print-only">D. </span>A bigger fuse</span></label>
+        <div class="why" hidden><p>Generator CO can drift into the house through windows, vents and gaps even from outside. CO alarms are your only warning.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="7" data-answer="2">
+        <legend><span class="mono dim small">Q8</span> On a winter day in Iowa, how much energy might a 100-watt solar panel produce?</legend>
+        <label class="choice"><input type="radio" name="q7" value="0"> <span><span class="print-only">A. </span>None at all</span></label>
+        <label class="choice"><input type="radio" name="q7" value="1"> <span><span class="print-only">B. </span>100 watt-hours per hour all day</span></label>
+        <label class="choice"><input type="radio" name="q7" value="2"> <span><span class="print-only">C. </span>Roughly 200 to 300 watt-hours on a clear day, much less when cloudy or covered with snow</span></label>
+        <label class="choice"><input type="radio" name="q7" value="3"> <span><span class="print-only">D. </span>1,000 watt-hours</span></label>
+        <div class="why" hidden><p>A panel's rating is its output in ideal full sun. Iowa winter days are short with low sun, so expect only a few 'peak sun hours'. Snow on the panel stops output entirely.</p></div>
+      </fieldset>
+      <div class="quiz-actions screen-only">
+        <button type="submit" class="btn btn-primary">Check answers</button>
+        <button type="button" class="btn" id="quiz-reset" hidden>Try again</button>
+      </div>
+      <p class="mono quiz-result" id="quiz-result" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="scenarios" aria-labelledby="scen-h">
+    <h2 id="scen-h">Scenario problems</h2>
+    <p class="small screen-only">Write your own plan first. Then reveal the model answer, compare, and tick each point your plan covered. Your writing stays on this device.</p>
+    <div class="panel scenario" data-s="0" data-points="7">
+      <h3><span class="scen-num">S1</span>Sizing the backup</h3>
+      <div class="scen-setup"><p>You live in a Cedar Falls ranch house with a basement. In a summer outage, you want to run: refrigerator (150 running watts, about 600 starting), chest freezer (100 running, about 400 starting), sump pump (800 running, about 1,600 starting), a box fan (75 W), LED lights (40 W total), phone and laptop charging (100 W). The furnace and AC are not needed in summer. You're considering a 3,500-running-watt (4,000 starting) portable generator.</p></div>
+      <div class="scen-ask"><strong class="label">Your task</strong><p>Is the generator big enough? Show your math. How will you connect it, where will you run it, and how much fuel will you need for a 4-day outage?</p></div>
+      <label class="screen-only scen-label" for="s0-ans">Your answer</label>
+      <textarea class="scen-answer screen-only" id="s0-ans" rows="6" placeholder="Write your plan, step by step. Be specific: who, what, in what order, and why."></textarea>
+      <div class="print-only answer-lines" aria-hidden="true"></div>
+      <div class="scen-buttons screen-only">
+        <button type="button" class="btn btn-primary" data-reveal>Reveal model answer</button>
+        <button type="button" class="btn" data-copy title="Copies the problem, your answer and the grading points so you can paste them into an AI chat while online">Copy for AI coach</button>
+      </div>
+      <div class="model course-answer" hidden>
+        <h4 class="green">Model answer</h4>
+        <p><strong>Running load if everything runs at once:</strong> 150 + 100 + 800 + 75 + 40 + 100 = <strong>1,265 W</strong>.</p>
+<p><strong>Worst-case starting moment:</strong> the biggest motor (sump pump) starts while everything else is running: 1,265 − 800 + 1,600 = <strong>2,065 W</strong>. If the fridge and freezer happen to start at the same moment too, it's higher, but still well under 4,000.</p>
+<p><strong>Verdict:</strong> a 3,500/4,000 W generator is comfortably big enough, with room to spare for a window AC unit or a microwave used briefly.</p>
+<p><strong>Connection:</strong> heavy-duty outdoor extension cords (12-gauge for the sump pump), each running to one appliance, or better, a transfer switch or interlock installed by a licensed electrician. Never a double-male cord into an outlet.</p>
+<p><strong>Location:</strong> outside, at least 20 feet from the house, exhaust pointing away from windows and doors, on level ground, protected from rain by an open-sided cover. CO alarms on every level of the house.</p>
+<p><strong>Fuel:</strong> a typical 3,500 W generator burns about 0.2 to 0.3 gallons per hour at a light load. Running it 12 hours a day (and off at night, with the fridge and freezer kept closed): about 3 gallons a day, <strong>roughly 12 gallons for 4 days</strong>. Store in approved cans with stabilizer in a detached shed. Refuel only when the generator is off and cool.</p>
+<p><strong>Smart use:</strong> run it in blocks (for example, 2 hours on, 1 hour off for the fridge and freezer), and keep the sump pump on whenever it's raining.</p>
+        <h4 class="amber">Self-grade: did your plan…</h4>
+        <ul class="rubric">
+          <li><label><input type="checkbox" data-point="0"> <span>Adds up the running watts correctly (about 1,265 W)</span></label></li>
+          <li><label><input type="checkbox" data-point="1"> <span>Accounts for starting surge of the biggest motor</span></label></li>
+          <li><label><input type="checkbox" data-point="2"> <span>Concludes the generator is adequate, with reasons</span></label></li>
+          <li><label><input type="checkbox" data-point="3"> <span>Connects safely with heavy-duty cords or a transfer switch, never backfeeding</span></label></li>
+          <li><label><input type="checkbox" data-point="4"> <span>Runs it outside at least 20 feet away, with CO alarms inside</span></label></li>
+          <li><label><input type="checkbox" data-point="5"> <span>Estimates fuel use and total fuel for 4 days</span></label></li>
+          <li><label><input type="checkbox" data-point="6"> <span>Mentions safe fuel storage and refueling only when cool</span></label></li>
+        </ul>
+        <p class="mono small" data-scen-score></p>
+      </div>
+      <script type="application/json" class="scen-data">{"ask": "Is the generator big enough? Show your math. How will you connect it, where will you run it, and how much fuel will you need for a 4-day outage?", "points": ["Adds up the running watts correctly (about 1,265 W)", "Accounts for starting surge of the biggest motor", "Concludes the generator is adequate, with reasons", "Connects safely with heavy-duty cords or a transfer switch, never backfeeding", "Runs it outside at least 20 feet away, with CO alarms inside", "Estimates fuel use and total fuel for 4 days", "Mentions safe fuel storage and refueling only when cool"], "setup": "You live in a Cedar Falls ranch house with a basement. In a summer outage, you want to run: refrigerator (150 running watts, about 600 starting), chest freezer (100 running, about 400 starting), sump pump (800 running, about 1,600 starting), a box fan (75 W), LED lights (40 W total), phone and laptop charging (100 W). The furnace and AC are not needed in summer. You\u0027re considering a 3,500-running-watt (4,000 starting) portable generator.", "title": "Sizing the backup"}</script>
+    </div>
+    <div class="panel scenario" data-s="1" data-points="7">
+      <h3><span class="scen-num">S2</span>The CPAP and the quiet night</h3>
+      <div class="scen-setup"><p>Your father lives with you in a Des Moines apartment. He uses a CPAP machine at night (about 40 watts without the heated humidifier). Generators aren't allowed on the apartment balcony. An ice storm may knock power out for 3 nights.</p></div>
+      <div class="scen-ask"><strong class="label">Your task</strong><p>Design a power plan for his CPAP for 3 nights, without a generator.</p></div>
+      <label class="screen-only scen-label" for="s1-ans">Your answer</label>
+      <textarea class="scen-answer screen-only" id="s1-ans" rows="6" placeholder="Write your plan, step by step. Be specific: who, what, in what order, and why."></textarea>
+      <div class="print-only answer-lines" aria-hidden="true"></div>
+      <div class="scen-buttons screen-only">
+        <button type="button" class="btn btn-primary" data-reveal>Reveal model answer</button>
+        <button type="button" class="btn" data-copy title="Copies the problem, your answer and the grading points so you can paste them into an AI chat while online">Copy for AI coach</button>
+      </div>
+      <div class="model course-answer" hidden>
+        <h4 class="green">Model answer</h4>
+        <p><strong>Energy needed:</strong> 40 W × 8 hours = 320 Wh per night. Three nights = about 960 Wh. Add about 15 to 20% for inverter losses: around <strong>1,100 to 1,200 Wh</strong>.</p>
+<p><strong>Options:</strong></p>
+<ul>
+<li><strong>A portable power station of about 1,000 to 1,500 Wh,</strong> fully charged before the storm. Better still, run the CPAP through a <strong>DC adapter</strong> from the manufacturer, which avoids inverter losses and can nearly double runtime.</li>
+<li><strong>Turn off the heated humidifier</strong> during an outage; it can use several times more power than the CPAP itself.</li>
+<li><strong>Recharge during the day:</strong> in a car (with the engine running outside, not in a closed garage), at a library, warming center or friend's house with power, or from solar panels on a window or balcony if allowed.</li>
+<li><strong>Backup:</strong> a CPAP-specific battery pack from the manufacturer.</li>
+</ul>
+<p><strong>Plan B:</strong> know where the nearest warming center or hospital is, and talk with his doctor about how risky a missed night or two would be for him.</p>
+<p><strong>Before the storm:</strong> charge everything, test the power station with the CPAP for a full night, and keep a list of local places with power.</p>
+        <h4 class="amber">Self-grade: did your plan…</h4>
+        <ul class="rubric">
+          <li><label><input type="checkbox" data-point="0"> <span>Calculates nightly energy need (about 320 Wh)</span></label></li>
+          <li><label><input type="checkbox" data-point="1"> <span>Accounts for multiple nights and inverter losses</span></label></li>
+          <li><label><input type="checkbox" data-point="2"> <span>Chooses a power station of adequate capacity</span></label></li>
+          <li><label><input type="checkbox" data-point="3"> <span>Turns off the humidifier or uses a DC adapter to save power</span></label></li>
+          <li><label><input type="checkbox" data-point="4"> <span>Has a way to recharge during the day</span></label></li>
+          <li><label><input type="checkbox" data-point="5"> <span>Tests the setup before the storm</span></label></li>
+          <li><label><input type="checkbox" data-point="6"> <span>Has a Plan B (warming center, doctor&#39;s advice)</span></label></li>
+        </ul>
+        <p class="mono small" data-scen-score></p>
+      </div>
+      <script type="application/json" class="scen-data">{"ask": "Design a power plan for his CPAP for 3 nights, without a generator.", "points": ["Calculates nightly energy need (about 320 Wh)", "Accounts for multiple nights and inverter losses", "Chooses a power station of adequate capacity", "Turns off the humidifier or uses a DC adapter to save power", "Has a way to recharge during the day", "Tests the setup before the storm", "Has a Plan B (warming center, doctor\u0027s advice)"], "setup": "Your father lives with you in a Des Moines apartment. He uses a CPAP machine at night (about 40 watts without the heated humidifier). Generators aren\u0027t allowed on the apartment balcony. An ice storm may knock power out for 3 nights.", "title": "The CPAP and the quiet night"}</script>
+    </div>
+  </section>
+
+  <section class="drills" aria-labelledby="drill-h">
+    <h2 id="drill-h">Field drills</h2>
+    <p class="small">Do these for real. Tick each one when you have done it at least once.</p>
+    <ul class="rubric">
+      <li><label><input type="checkbox" data-drill="0"> <span><p>Walk through your house and list what you'd want powered in a 3-day outage. Look up each item's running watts (on the label) and starting watts for motors. Add them up.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="1"> <span><p>If you own a generator: start it every month and run it under load for 20 minutes. Check oil. Add stabilizer to fuel.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="2"> <span><p>Charge a power bank and run a lamp, radio or fan from it overnight. Note how long it lasts.</p></span></label></li>
+    </ul>
+  </section>
+
+  <section class="print-only answer-key">
+    <h2>Answer key</h2>
+    <ol><li><strong>C.</strong> Watts are the rate; watt-hours are the total. 100 W × 5 h = 500 Wh. A 1,000 Wh power station could run it for about 8 to 9 hours after inverter losses.</li><li><strong>A.</strong> Motors (fridges, freezers, well pumps, furnace blowers, sump pumps) have a starting or surge load. Size the generator so it can handle the biggest starting load plus everything else that&#39;s running.</li><li><strong>A.</strong> A generator connected without a transfer switch or interlock can send power out through your meter onto lines that crews believe are dead. It can also overload wiring. Use a transfer switch, an interlock installed by an electrician, or extension cords.</li><li><strong>D.</strong> Rated outdoor cords sized for the load, or a professionally installed transfer switch or interlock, are the safe options.</li><li><strong>D.</strong> They produce no fumes and can be used indoors, but their capacity is limited. Recharge them from a generator, a car or solar panels.</li><li><strong>D.</strong> Untreated gas goes stale in months, gumming up carburetors. Stabilizer extends that to around a year or more. Store it in a detached shed or well-ventilated area away from ignition sources.</li><li><strong>A.</strong> Generator CO can drift into the house through windows, vents and gaps even from outside. CO alarms are your only warning.</li><li><strong>C.</strong> A panel&#39;s rating is its output in ideal full sun. Iowa winter days are short with low sun, so expect only a few &#39;peak sun hours&#39;. Snow on the panel stops output entirely.</li></ol>
+  </section>
+
+  <section class="print-only terms">
+    <h2>Terms used</h2>
+    <dl><dt>transfer switch</dt><dd>A switch, installed by an electrician, that disconnects a house from the grid before generator power can flow in.</dd><dt>backfeed</dt><dd>Sending generator power into a building&#39;s wiring without a transfer switch. It can electrocute line workers.</dd><dt>watt-hour</dt><dd>A unit of stored energy. A 100-watt load running for one hour uses 100 watt-hours (Wh).</dd></dl>
+  </section>
+
+  <section class="sources">
+    <h2>Sources and further reading</h2>
+    <ul>
+      <li><a href="https://www.osha.gov/sites/default/files/publications/OSHA3286.pdf" rel="noopener">OSHA: Portable Generator Safety</a><span class="print-only url"> https://www.osha.gov/sites/default/files/publications/OSHA3286.pdf</span> <span class="dim">(Public domain (US government))</span></li>
+      <li><a href="https://www.ready.gov/power-outages" rel="noopener">Ready.gov: Power Outages</a><span class="print-only url"> https://www.ready.gov/power-outages</span> <span class="dim">(Public domain (US government))</span></li>
+      <li><a href="https://www.energy.gov/cmei/systems/solar-and-resilience-basics" rel="noopener">US Department of Energy: Solar and Resilience Basics</a><span class="print-only url"> https://www.energy.gov/cmei/systems/solar-and-resilience-basics</span> <span class="dim">(Public domain (US government))</span></li>
+      <li><a href="https://www.cdc.gov/carbon-monoxide/about/index.html" rel="noopener">CDC: Carbon Monoxide Poisoning Basics</a><span class="print-only url"> https://www.cdc.gov/carbon-monoxide/about/index.html</span> <span class="dim">(Public domain (US government))</span></li>
+    </ul>
+  </section>
+</article>
+
+<nav class="chapter-nav screen-only" aria-label="Chapters">
+<a class="btn" href="../../course/land-navigation/">← Land navigation without GPS</a>  <a class="btn" href="../../course/">All chapters</a>
+<a class="btn btn-primary" href="../../course/preserving-food/">Preserving food →</a></nav>
+<script type="application/json" id="page-terms">{"backfeed": "Sending generator power into a building\u0027s wiring without a transfer switch. It can electrocute line workers.", "transfer switch": "A switch, installed by an electrician, that disconnects a house from the grid before generator power can flow in.", "watt-hour": "A unit of stored energy. A 100-watt load running for one hour uses 100 watt-hours (Wh)."}</script>
+</main>
+<footer class="foot wrap">
+  <p class="disclaimer"><strong>Educational content only.</strong> Not a substitute for professional medical, legal or emergency guidance. Always follow official instructions during an emergency. In danger, call 911.</p>
+  <p class="foot-links"><a href="../../about/">About and sources</a> <a href="../../glossary/">Glossary</a> <a href="../../course/">Training course</a> <a href="../../manuals/">Manuals</a> <a href="../../library/">Free library</a> <a href="../../vehicles/">My vehicles</a> <a href="../../offline/">Offline settings</a> <a href="../../print/binder/">Print binder</a></p>
+  <p class="build">Build 2026-11-29 18:54 UTC</p>
+</footer>
+<nav class="tabbar" aria-label="Main">
+  <a href="../../" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-home"/></svg>Home</a>
+  <a href="../../search/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-search"/></svg>Search</a>
+  <a href="../../course/" aria-current="page"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-train"/></svg>Train</a>
+  <a href="../../map/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-map"/></svg>Map</a>
+  <a href="../../tools/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-tools"/></svg>Tools</a>
+  <a href="../../status/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-status"/></svg>Status</a>
+</nav>
+<div class="popover" id="term-pop" role="dialog" aria-modal="false" hidden>
+  <div class="popover-head"><strong id="term-pop-title"></strong><button type="button" class="icon-btn" id="term-pop-close" aria-label="Close definition"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-close"/></svg></button></div>
+  <p id="term-pop-body"></p>
+  <a href="../../glossary/" class="small">Open glossary</a>
+</div>
+<div class="toast" id="update-toast" hidden><span>Update ready.</span> <button type="button" id="update-reload">Reload</button></div>
+<script src="../../js/region.js" defer></script>
+<script src="../../js/store.js" defer></script>
+<script src="../../js/course.js" defer></script>
+<script src="../../js/app.js" defer></script>
+</body>
+</html>
