@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Building a neighborhood network · Training course · Handcrank</title>
+<meta name="description" content="Mapping skills and needs on your block, check-in systems and mutual aid.">
+<meta name="theme-color" content="#131211">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../icons/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Handcrank">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<link rel="apple-touch-startup-image" href="../../splash/splash-750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)">
+<script>try{var t=localStorage.getItem("ir-theme");if(t)document.documentElement.dataset.theme=t;if(t==="light")document.querySelector('meta[name="theme-color"]').content="#f7f4ef";}catch(e){}</script>
+<link rel="stylesheet" href="../../css/app.css">
+<link rel="stylesheet" href="../../css/print.css" media="print">
+</head>
+<body data-root="../../" data-built="2026-12-06T19:23:59+00:00">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="../../" aria-label="Handcrank home"><svg class="ico brand-mark" aria-hidden="true"><use href="../../icons/sprite.svg#i-mark"/></svg><span>Handcrank</span></a>
+  <div class="topbar-right">
+    <a class="region-chip mono" id="region-chip" href="../../region/" aria-label="Your state (change)" title="Your state">IA</a>
+    <span class="net" id="net" role="status" aria-live="polite">ONLINE</span>
+    <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch light or dark mode"><svg class="ico i-sun" aria-hidden="true"><use href="../../icons/sprite.svg#i-sun"/></svg><svg class="ico i-moon" aria-hidden="true"><use href="../../icons/sprite.svg#i-moon"/></svg></button>
+  </div>
+</header>
+<main id="main" class="wrap">
+<div class="page-head">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="../../">Home</a><span class="sep" aria-hidden="true">/</span><a href="../../course/">Course</a><span class="sep" aria-hidden="true">/</span><span>Level 3 · Advanced</span>
+  </nav>
+  <div class="topic-actions"><button type="button" class="btn btn-ghost" data-print aria-label="Print or save as PDF"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-print"/></svg><span class="small">Print</span></button></div>
+</div>
+<article class="topic chapter" id="chapter" data-chapter="neighborhood-network" data-pass="80" data-quiz-count="8" data-scen-count="2">
+  <header class="topic-head">
+    <p class="kicker">Chapter 3.2 · Rank SPECIALIST</p>
+    <h1>Building a neighborhood network</h1>
+    <p class="lead">Mapping skills and needs on your block, check-in systems and mutual aid.</p>
+    <p class="meta"><span class="tag">45 min</span><span class="tag">8 questions</span><span class="tag">2 scenarios</span><span>Reviewed 2026-11-28</span></p>
+    <p class="mono small" id="ch-status" role="status" aria-live="polite"></p>
+  </header>
+
+  <section class="panel objectives">
+    <h2>Objectives</h2>
+    <p class="small">By the end of this chapter you should be able to:</p>
+    <ul><li>Start a neighborhood preparedness group without it becoming a burden.</li><li>Map your block&#39;s people, skills, needs and resources, while protecting privacy.</li><li>Set up a check-in and help-request system that works without phones.</li><li>Organize mutual aid fairly and safely.</li><li>Connect your group to official emergency management and CERT.</li></ul>
+    <h3>Read alongside</h3>
+    <ul class="small"><li><a href="../../t/signal-plan/">Making a family signal plan</a></li><li><a href="../../t/frs-gmrs/">FRS and GMRS radio channels</a></li><li><a href="../../t/neighborhood-plan/">Neighborhood plan</a></li><li><a href="../../t/skills-inventory/">Household and neighborhood skills inventory</a></li></ul>
+  </section>
+
+  <div class="prose"><p>After the 2020 <button type="button" class="term" data-term="derecho">derecho</button>, many Iowans said the same thing: the help that arrived first came from neighbors. Chainsaws came from down the street, not from the city. A neighborhood that knows itself before a disaster can do in hours what takes official responders days.</p>
+<h2 id="start-social-not-survivalist">Start social, not survivalist</h2>
+<p>People join things that are friendly and useful. Effective neighborhood groups start with:</p>
+<ul>
+<li>A block party, potluck or coffee morning</li>
+<li>A sign-up sheet for contact information (voluntary)</li>
+<li>A group text or chat</li>
+<li>One or two small, useful projects: a shared tool list, a snow-shoveling buddy system for older neighbors</li>
+</ul>
+<p>Lead with "let's look out for each other," not with doom.</p>
+<h2 id="map-your-neighborhood">Map your neighborhood</h2>
+<p>With people's consent, build a simple roster and map:</p>
+<ul>
+<li><strong>Households:</strong> names, phone numbers, best way to reach them</li>
+<li><strong>People who may need extra help:</strong> older adults living alone, people with disabilities or on medical equipment, newborns, people who don't speak English well</li>
+<li><strong>Skills:</strong> medical, electrical, plumbing, carpentry, chainsaw, ham radio, childcare, cooking for crowds</li>
+<li><strong>Equipment:</strong> generators, chainsaws, ladders, trucks, 4-wheel drive, wood stoves, pools (non-drinking water)</li>
+</ul>
+<aside class="callout callout-warning" role="note"><span class="callout-label">WARNING</span><p>Protect this information. Keep it on paper and with only a few trusted organizers. Never share where people keep valuables, firearms or supplies, and never post the roster online.</p></aside>
+
+<h2 id="organize-in-small-zones">Organize in small zones</h2>
+<p>Split larger areas into zones of 6 to 10 households with a zone captain. Captains know their zone, check on it after an event, and report to a neighborhood coordinator. This matches the span of control you learned in the leadership chapter.</p>
+<h2 id="check-ins-that-work-without-phones">Check-ins that work without phones</h2>
+<ul>
+<li><strong>OK/HELP cards:</strong> a green card in the front window means OK; red means "we need help." No card means "check on us."</li>
+<li><strong>Meeting point:</strong> a central driveway, park or church parking lot, at set times after an event.</li>
+<li><strong>Radios:</strong> an agreed <button type="button" class="term" data-term="FRS">FRS</button>/<button type="button" class="term" data-term="GMRS">GMRS</button> channel and check-in times.</li>
+<li><strong>Walk the block:</strong> zone captains in pairs, safety first.</li>
+</ul>
+<h2 id="mutual-aid">Mutual aid</h2>
+<p>Mutual aid works best with simple agreements:</p>
+<ul>
+<li><strong>Tool library:</strong> a sign-out sheet for chainsaws, ladders, generators.</li>
+<li><strong>Charging station:</strong> a generator household offers set hours; others contribute fuel.</li>
+<li><strong>Shared meals:</strong> during long outages, cook together to save fuel and lift morale.</li>
+<li><strong>Skills swap:</strong> the nurse checks the injured; the electrician checks generator hookups.</li>
+<li><strong>Fairness:</strong> write down who's giving what. Rotate burdens. Generosity lasts longer when it isn't one-way.</li>
+</ul>
+<h2 id="connect-upward">Connect upward</h2>
+<ul>
+<li><strong>County emergency management:</strong> let them know your group exists. Many Iowa counties welcome neighborhood contacts.</li>
+<li><strong><button type="button" class="term" data-term="CERT">CERT</button>:</strong> Community Emergency Response Team training teaches disaster first aid, light search and rescue, fire safety and team organization.</li>
+<li><strong>Local churches, schools and service clubs</strong> often become hubs; know who runs them.</li>
+<li><strong>Report what you find</strong> (injuries, blocked roads, downed lines, people needing evacuation) to 911 or the EOC.</li>
+</ul></div>
+
+  <section class="quiz" id="quiz" aria-labelledby="quiz-h">
+    <h2 id="quiz-h">Quiz</h2>
+    <p class="small screen-only">Pick one answer for each question, then check. You need 80% to pass. Every answer comes with an explanation.</p>
+    <form id="quiz-form">
+      <fieldset class="q" data-q="0" data-answer="1">
+        <legend><span class="mono dim small">Q1</span> What&#39;s the best way to start a neighborhood preparedness group?</legend>
+        <label class="choice"><input type="radio" name="q0" value="0"> <span><span class="print-only">A. </span>Send a long survey demanding everyone&#39;s supplies</span></label>
+        <label class="choice"><input type="radio" name="q0" value="1"> <span><span class="print-only">B. </span>Start small and social: a block meeting or cookout with a short, useful agenda</span></label>
+        <label class="choice"><input type="radio" name="q0" value="2"> <span><span class="print-only">C. </span>Announce that you&#39;re in charge</span></label>
+        <label class="choice"><input type="radio" name="q0" value="3"> <span><span class="print-only">D. </span>Wait for the city to organize it</span></label>
+        <div class="why" hidden><p>People join things that are friendly and useful. A cookout where neighbors meet, swap phone numbers and learn who needs extra help is a strong start.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="1" data-answer="3">
+        <legend><span class="mono dim small">Q2</span> What information should a neighborhood map or roster include?</legend>
+        <label class="choice"><input type="radio" name="q1" value="0"> <span><span class="print-only">A. </span>Everyone&#39;s bank details</span></label>
+        <label class="choice"><input type="radio" name="q1" value="1"> <span><span class="print-only">B. </span>Gun inventories</span></label>
+        <label class="choice"><input type="radio" name="q1" value="2"> <span><span class="print-only">C. </span>Where each family keeps its valuables</span></label>
+        <label class="choice"><input type="radio" name="q1" value="3"> <span><span class="print-only">D. </span>Households, contact info, people who may need extra help, useful skills and shared equipment, kept by consent and stored carefully</span></label>
+        <div class="why" hidden><p>Collect only what helps in an emergency, only with permission, and store it securely on paper and devices. Never share it publicly.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="2" data-answer="1">
+        <legend><span class="mono dim small">Q3</span> What&#39;s a common no-phone check-in signal for a neighborhood after a disaster?</legend>
+        <label class="choice"><input type="radio" name="q2" value="0"> <span><span class="print-only">A. </span>Flashing lights randomly</span></label>
+        <label class="choice"><input type="radio" name="q2" value="1"> <span><span class="print-only">B. </span>A colored card or cloth in a front window or on the door: one color for &#39;OK&#39;, another for &#39;need help&#39;</span></label>
+        <label class="choice"><input type="radio" name="q2" value="2"> <span><span class="print-only">C. </span>No signal is needed</span></label>
+        <label class="choice"><input type="radio" name="q2" value="3"> <span><span class="print-only">D. </span>Shouting at night</span></label>
+        <div class="why" hidden><p>A simple visual signal lets a team walking the block quickly see which houses need a knock. Agree on the colors in advance and print cards for every house.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="3" data-answer="3">
+        <legend><span class="mono dim small">Q4</span> What is CERT?</legend>
+        <label class="choice"><input type="radio" name="q3" value="0"> <span><span class="print-only">A. </span>A police unit</span></label>
+        <label class="choice"><input type="radio" name="q3" value="1"> <span><span class="print-only">B. </span>A type of radio</span></label>
+        <label class="choice"><input type="radio" name="q3" value="2"> <span><span class="print-only">C. </span>A FEMA grant</span></label>
+        <label class="choice"><input type="radio" name="q3" value="3"> <span><span class="print-only">D. </span>Community Emergency Response Team: free FEMA-backed training for residents in disaster first aid, light search and rescue, fire safety and team organization</span></label>
+        <div class="why" hidden><p>CERT programs are run locally by emergency management agencies in many Iowa counties. Graduates know how to help safely and how to work with responders.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="4" data-answer="3">
+        <legend><span class="mono dim small">Q5</span> Why should a neighborhood group register its plan with the county emergency management agency?</legend>
+        <label class="choice"><input type="radio" name="q4" value="0"> <span><span class="print-only">A. </span>It&#39;s required by law</span></label>
+        <label class="choice"><input type="radio" name="q4" value="1"> <span><span class="print-only">B. </span>To get special access to closed areas</span></label>
+        <label class="choice"><input type="radio" name="q4" value="2"> <span><span class="print-only">C. </span>To get free supplies</span></label>
+        <label class="choice"><input type="radio" name="q4" value="3"> <span><span class="print-only">D. </span>So officials know you exist, can share information, and you can plug into official response instead of working against it</span></label>
+        <div class="why" hidden><p>Coordination prevents duplication and lets responders use your group's information (who needs help, which streets are blocked).</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="5" data-answer="2">
+        <legend><span class="mono dim small">Q6</span> During a long outage, a neighbor with a generator offers to charge everyone&#39;s phones. What&#39;s the main risk to manage?</legend>
+        <label class="choice"><input type="radio" name="q5" value="0"> <span><span class="print-only">A. </span>It&#39;s illegal</span></label>
+        <label class="choice"><input type="radio" name="q5" value="1"> <span><span class="print-only">B. </span>Phones will be stolen</span></label>
+        <label class="choice"><input type="radio" name="q5" value="2"> <span><span class="print-only">C. </span>Carbon monoxide and fire safety, and keeping the arrangement fair so it doesn&#39;t burn out the volunteer</span></label>
+        <label class="choice"><input type="radio" name="q5" value="3"> <span><span class="print-only">D. </span>Nobody will show up</span></label>
+        <div class="why" hidden><p>Keep the generator outside and far from windows, set charging hours, and share fuel costs or contributions so the host isn't exploited.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="6" data-answer="1">
+        <legend><span class="mono dim small">Q7</span> Which approach to mutual aid tends to last longest?</legend>
+        <label class="choice"><input type="radio" name="q6" value="0"> <span><span class="print-only">A. </span>Strict trading only</span></label>
+        <label class="choice"><input type="radio" name="q6" value="1"> <span><span class="print-only">B. </span>Clear, simple agreements on what&#39;s shared, how and when, with everyone contributing what they can</span></label>
+        <label class="choice"><input type="radio" name="q6" value="2"> <span><span class="print-only">C. </span>Unlimited giving by a few generous people</span></label>
+        <label class="choice"><input type="radio" name="q6" value="3"> <span><span class="print-only">D. </span>No rules, just goodwill</span></label>
+        <div class="why" hidden><p>Goodwill runs out when a few people carry everyone. Simple agreements ('each household brings one dish to the shared meal'; 'tool library sign-out sheet') keep generosity sustainable.</p></div>
+      </fieldset>
+      <fieldset class="q" data-q="7" data-answer="2">
+        <legend><span class="mono dim small">Q8</span> What&#39;s the first thing a block team does when walking the neighborhood after a storm?</legend>
+        <label class="choice"><input type="radio" name="q7" value="0"> <span><span class="print-only">A. </span>Take photos for social media</span></label>
+        <label class="choice"><input type="radio" name="q7" value="1"> <span><span class="print-only">B. </span>Start clearing trees</span></label>
+        <label class="choice"><input type="radio" name="q7" value="2"> <span><span class="print-only">C. </span>Check their own safety (downed lines, gas, debris), then check houses with no &#39;OK&#39; signal and known vulnerable residents first</span></label>
+        <label class="choice"><input type="radio" name="q7" value="3"> <span><span class="print-only">D. </span>Look for supplies</span></label>
+        <div class="why" hidden><p>Team safety comes first, then priority checks on people who most likely need help. Record what you find and report serious problems to 911 or the EOC.</p></div>
+      </fieldset>
+      <div class="quiz-actions screen-only">
+        <button type="submit" class="btn btn-primary">Check answers</button>
+        <button type="button" class="btn" id="quiz-reset" hidden>Try again</button>
+      </div>
+      <p class="mono quiz-result" id="quiz-result" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="scenarios" aria-labelledby="scen-h">
+    <h2 id="scen-h">Scenario problems</h2>
+    <p class="small screen-only">Write your own plan first. Then reveal the model answer, compare, and tick each point your plan covered. Your writing stays on this device.</p>
+    <div class="panel scenario" data-s="0" data-points="8">
+      <h3><span class="scen-num">S1</span>Starting from zero</h3>
+      <div class="scen-setup"><p>You live on a suburban street in Urbandale with 24 houses. You know 3 neighbors by name. After the 2020 derecho, you remember people struggling alone for days: an older man ran out of his medicine, a young mom with a newborn had no way to cool the house, and two households had chainsaws but didn't know who needed help.</p></div>
+      <div class="scen-ask"><strong class="label">Your task</strong><p>Lay out a 3-month plan to build a working neighborhood network, from the first conversation to a tested emergency plan.</p></div>
+      <label class="screen-only scen-label" for="s0-ans">Your answer</label>
+      <textarea class="scen-answer screen-only" id="s0-ans" rows="6" placeholder="Write your plan, step by step. Be specific: who, what, in what order, and why."></textarea>
+      <div class="print-only answer-lines" aria-hidden="true"></div>
+      <div class="scen-buttons screen-only">
+        <button type="button" class="btn btn-primary" data-reveal>Reveal model answer</button>
+        <button type="button" class="btn" data-copy title="Copies the problem, your answer and the grading points so you can paste them into an AI chat while online">Copy for AI coach</button>
+      </div>
+      <div class="model course-answer" hidden>
+        <h4 class="green">Model answer</h4>
+        <p><strong>Month 1: Meet and connect</strong></p>
+<ul>
+<li>Talk to the 3 neighbors you know; recruit 1 or 2 to help.</li>
+<li>Host a simple block gathering (driveway potluck or a coffee morning). Bring printed contact sheets for people to fill out voluntarily: name, phone, email, best way to reach, and an optional line for "anything we should know in an emergency" (medical needs, mobility, pets, newborns).</li>
+<li>Create a group text or chat for the street.</li>
+</ul>
+<p><strong>Month 2: Map and organize</strong></p>
+<ul>
+<li>With consent, build a simple map and roster: who lives where, who may need extra help (older adults living alone, people on medical equipment, newborns), and skills and equipment (medical training, chainsaws, generators, ladders, trucks).</li>
+<li>Split the street into 3 or 4 zones of 6 to 8 houses, each with a zone captain.</li>
+<li>Choose a meeting point (a central driveway or a park) and a no-phone signal (OK/HELP cards for every door).</li>
+<li>Keep the roster on paper with 2 or 3 captains, and don't post it publicly.</li>
+</ul>
+<p><strong>Month 3: Plan and practice</strong></p>
+<ul>
+<li>Write a one-page plan: when we activate (warning or after damage), check-in process (cards, then zone captains walk their zone), priority checks on vulnerable people, the meeting point, radio channel if any.</li>
+<li>Run a 30-minute drill on a Saturday: put out cards, captains walk zones, report to the coordinator.</li>
+<li>Connect with Polk County Emergency Management and ask about CERT training for a few members.</li>
+</ul>
+<p><strong>Keep it alive:</strong> two gatherings a year, update the roster each spring, and a drill each fall.</p>
+        <h4 class="amber">Self-grade: did your plan…</h4>
+        <ul class="rubric">
+          <li><label><input type="checkbox" data-point="0"> <span>Starts with a social, low-pressure gathering</span></label></li>
+          <li><label><input type="checkbox" data-point="1"> <span>Collects contact and needs information voluntarily and protects it</span></label></li>
+          <li><label><input type="checkbox" data-point="2"> <span>Identifies vulnerable residents and key skills and equipment</span></label></li>
+          <li><label><input type="checkbox" data-point="3"> <span>Divides the street into small zones with captains</span></label></li>
+          <li><label><input type="checkbox" data-point="4"> <span>Sets a meeting point and a no-phone OK/HELP signal</span></label></li>
+          <li><label><input type="checkbox" data-point="5"> <span>Writes a short activation and check-in plan</span></label></li>
+          <li><label><input type="checkbox" data-point="6"> <span>Runs a drill</span></label></li>
+          <li><label><input type="checkbox" data-point="7"> <span>Connects with county emergency management or CERT</span></label></li>
+        </ul>
+        <p class="mono small" data-scen-score></p>
+      </div>
+      <script type="application/json" class="scen-data">{"ask": "Lay out a 3-month plan to build a working neighborhood network, from the first conversation to a tested emergency plan.", "points": ["Starts with a social, low-pressure gathering", "Collects contact and needs information voluntarily and protects it", "Identifies vulnerable residents and key skills and equipment", "Divides the street into small zones with captains", "Sets a meeting point and a no-phone OK/HELP signal", "Writes a short activation and check-in plan", "Runs a drill", "Connects with county emergency management or CERT"], "setup": "You live on a suburban street in Urbandale with 24 houses. You know 3 neighbors by name. After the 2020 derecho, you remember people struggling alone for days: an older man ran out of his medicine, a young mom with a newborn had no way to cool the house, and two households had chainsaws but didn\u0027t know who needed help.", "title": "Starting from zero"}</script>
+    </div>
+    <div class="panel scenario" data-s="1" data-points="7">
+      <h3><span class="scen-num">S2</span>Day two after the ice storm</h3>
+      <div class="scen-setup"><p>Your rural neighborhood of 15 households near Shenandoah has had no power for 36 hours after an ice storm. It's 15°F. Roads are slick but passable. Your group's check shows: one older couple's furnace is out and their fireplace doesn't draw; a family with a newborn is getting cold; one man on home dialysis needs a treatment tomorrow; two households have generators and one has a wood stove with room to spare; several people have chainsaws.</p></div>
+      <div class="scen-ask"><strong class="label">Your task</strong><p>How do you match needs to resources today? Include safety rules and how you'll keep it fair.</p></div>
+      <label class="screen-only scen-label" for="s1-ans">Your answer</label>
+      <textarea class="scen-answer screen-only" id="s1-ans" rows="6" placeholder="Write your plan, step by step. Be specific: who, what, in what order, and why."></textarea>
+      <div class="print-only answer-lines" aria-hidden="true"></div>
+      <div class="scen-buttons screen-only">
+        <button type="button" class="btn btn-primary" data-reveal>Reveal model answer</button>
+        <button type="button" class="btn" data-copy title="Copies the problem, your answer and the grading points so you can paste them into an AI chat while online">Copy for AI coach</button>
+      </div>
+      <div class="model course-answer" hidden>
+        <h4 class="green">Model answer</h4>
+        <p><strong>Highest priority: medical.</strong> The dialysis patient: contact his dialysis center or call 911 / county EM today to arrange treatment at a center with power. Arrange a driver with a 4-wheel-drive vehicle.</p>
+<p><strong>Warmth:</strong></p>
+<ul>
+<li>The newborn family moves in with the wood-stove household (warmest, safest option) or to a warming center if one is open.</li>
+<li>The older couple: check for CO risk from their smoky fireplace (have them stop using it if it smokes into the room). Move them to the wood-stove house too, or to a generator house running a safe electric space heater in one room, or to a warming center.</li>
+</ul>
+<p><strong>Generators:</strong> used outside, 20+ feet from houses, with CO alarms inside. Set a schedule: each generator household runs a "charging station" for neighbors at set hours (phones, medical devices, power banks). Neighbors contribute fuel.</p>
+<p><strong>Chainsaws:</strong> crews of 2, only people experienced with saws, wearing chaps, eye and ear protection; clear access to homes of vulnerable people first; avoid trees tangled with power lines entirely and report them to the utility.</p>
+<p><strong>Fairness:</strong> a shared written list of who's hosting whom and who's contributing what (fuel, food, firewood). Rotate hosting if it lasts several days. Hosts should not carry the costs alone.</p>
+<p><strong>Report:</strong> pass the overall picture (needs, blocked roads, downed lines) to the county EOC.</p>
+        <h4 class="amber">Self-grade: did your plan…</h4>
+        <ul class="rubric">
+          <li><label><input type="checkbox" data-point="0"> <span>Treats the dialysis patient as top priority and gets official help</span></label></li>
+          <li><label><input type="checkbox" data-point="1"> <span>Moves the newborn and older couple to safe warmth</span></label></li>
+          <li><label><input type="checkbox" data-point="2"> <span>Addresses the CO risk from the smoky fireplace</span></label></li>
+          <li><label><input type="checkbox" data-point="3"> <span>Sets generator safety rules and a charging schedule</span></label></li>
+          <li><label><input type="checkbox" data-point="4"> <span>Sets chainsaw safety rules and avoids trees near power lines</span></label></li>
+          <li><label><input type="checkbox" data-point="5"> <span>Shares costs fairly (fuel, firewood, food contributions)</span></label></li>
+          <li><label><input type="checkbox" data-point="6"> <span>Reports needs to county emergency management</span></label></li>
+        </ul>
+        <p class="mono small" data-scen-score></p>
+      </div>
+      <script type="application/json" class="scen-data">{"ask": "How do you match needs to resources today? Include safety rules and how you\u0027ll keep it fair.", "points": ["Treats the dialysis patient as top priority and gets official help", "Moves the newborn and older couple to safe warmth", "Addresses the CO risk from the smoky fireplace", "Sets generator safety rules and a charging schedule", "Sets chainsaw safety rules and avoids trees near power lines", "Shares costs fairly (fuel, firewood, food contributions)", "Reports needs to county emergency management"], "setup": "Your rural neighborhood of 15 households near Shenandoah has had no power for 36 hours after an ice storm. It\u0027s 15\u00b0F. Roads are slick but passable. Your group\u0027s check shows: one older couple\u0027s furnace is out and their fireplace doesn\u0027t draw; a family with a newborn is getting cold; one man on home dialysis needs a treatment tomorrow; two households have generators and one has a wood stove with room to spare; several people have chainsaws.", "title": "Day two after the ice storm"}</script>
+    </div>
+  </section>
+
+  <section class="drills" aria-labelledby="drill-h">
+    <h2 id="drill-h">Field drills</h2>
+    <p class="small">Do these for real. Tick each one when you have done it at least once.</p>
+    <ul class="rubric">
+      <li><label><input type="checkbox" data-drill="0"> <span><p>Introduce yourself to two neighbors you don't know this month, and exchange phone numbers.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="1"> <span><p>Print OK/HELP cards for your street (green and red) and hand them out with a short explanation.</p></span></label></li>
+      <li><label><input type="checkbox" data-drill="2"> <span><p>Look up whether your county offers CERT training and when the next class is.</p></span></label></li>
+    </ul>
+  </section>
+
+  <section class="print-only answer-key">
+    <h2>Answer key</h2>
+    <ol><li><strong>B.</strong> People join things that are friendly and useful. A cookout where neighbors meet, swap phone numbers and learn who needs extra help is a strong start.</li><li><strong>D.</strong> Collect only what helps in an emergency, only with permission, and store it securely on paper and devices. Never share it publicly.</li><li><strong>B.</strong> A simple visual signal lets a team walking the block quickly see which houses need a knock. Agree on the colors in advance and print cards for every house.</li><li><strong>D.</strong> CERT programs are run locally by emergency management agencies in many Iowa counties. Graduates know how to help safely and how to work with responders.</li><li><strong>D.</strong> Coordination prevents duplication and lets responders use your group&#39;s information (who needs help, which streets are blocked).</li><li><strong>C.</strong> Keep the generator outside and far from windows, set charging hours, and share fuel costs or contributions so the host isn&#39;t exploited.</li><li><strong>B.</strong> Goodwill runs out when a few people carry everyone. Simple agreements (&#39;each household brings one dish to the shared meal&#39;; &#39;tool library sign-out sheet&#39;) keep generosity sustainable.</li><li><strong>C.</strong> Team safety comes first, then priority checks on people who most likely need help. Record what you find and report serious problems to 911 or the EOC.</li></ol>
+  </section>
+
+  <section class="print-only terms">
+    <h2>Terms used</h2>
+    <dl><dt>derecho</dt><dd>A long line of severe thunderstorms with straight-line winds of 58 mph or more along a path hundreds of miles long.</dd><dt>FRS</dt><dd>Family Radio Service. License-free walkie-talkies on 22 shared channels.</dd><dt>GMRS</dt><dd>General Mobile Radio Service. Higher-power radios on the FRS channels that need a simple FCC license.</dd><dt>CERT</dt><dd>Community Emergency Response Team, a free FEMA-supported program that trains volunteers in disaster response skills.</dd></dl>
+  </section>
+
+  <section class="sources">
+    <h2>Sources and further reading</h2>
+    <ul>
+      <li><a href="https://www.ready.gov/cert" rel="noopener">Ready.gov: Community Emergency Response Team (CERT)</a><span class="print-only url"> https://www.ready.gov/cert</span> <span class="dim">(Public domain (US government))</span></li>
+      <li><a href="https://www.ready.gov/plan" rel="noopener">Ready.gov: Make a Plan</a><span class="print-only url"> https://www.ready.gov/plan</span> <span class="dim">(Public domain (US government))</span></li>
+      <li><a href="https://homelandsecurity.iowa.gov/" rel="noopener">Iowa Homeland Security and Emergency Management</a><span class="print-only url"> https://homelandsecurity.iowa.gov/</span> <span class="dim">(Public information (State of Iowa))</span></li>
+    </ul>
+  </section>
+</article>
+
+<nav class="chapter-nav screen-only" aria-label="Chapters">
+<a class="btn" href="../../course/leadership-groups/">← Leadership and group dynamics</a>  <a class="btn" href="../../course/">All chapters</a>
+<a class="btn btn-primary" href="../../course/security-awareness/">Home security and situational awareness →</a></nav>
+<script type="application/json" id="page-terms">{"CERT": "Community Emergency Response Team, a free FEMA-supported program that trains volunteers in disaster response skills.", "FRS": "Family Radio Service. License-free walkie-talkies on 22 shared channels.", "GMRS": "General Mobile Radio Service. Higher-power radios on the FRS channels that need a simple FCC license.", "derecho": "A long line of severe thunderstorms with straight-line winds of 58 mph or more along a path hundreds of miles long."}</script>
+</main>
+<footer class="foot wrap">
+  <p class="disclaimer"><strong>Educational content only.</strong> Not a substitute for professional medical, legal or emergency guidance. Always follow official instructions during an emergency. In danger, call 911.</p>
+  <p class="foot-links"><a href="../../about/">About and sources</a> <a href="../../glossary/">Glossary</a> <a href="../../course/">Training course</a> <a href="../../manuals/">Manuals</a> <a href="../../library/">Free library</a> <a href="../../vehicles/">My vehicles</a> <a href="../../offline/">Offline settings</a> <a href="../../print/binder/">Print binder</a></p>
+  <p class="build">Build 2026-12-06 19:23 UTC</p>
+</footer>
+<nav class="tabbar" aria-label="Main">
+  <a href="../../" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-home"/></svg>Home</a>
+  <a href="../../search/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-search"/></svg>Search</a>
+  <a href="../../course/" aria-current="page"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-train"/></svg>Train</a>
+  <a href="../../map/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-map"/></svg>Map</a>
+  <a href="../../tools/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-tools"/></svg>Tools</a>
+  <a href="../../status/" ><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-status"/></svg>Status</a>
+</nav>
+<div class="popover" id="term-pop" role="dialog" aria-modal="false" hidden>
+  <div class="popover-head"><strong id="term-pop-title"></strong><button type="button" class="icon-btn" id="term-pop-close" aria-label="Close definition"><svg class="ico" aria-hidden="true"><use href="../../icons/sprite.svg#i-close"/></svg></button></div>
+  <p id="term-pop-body"></p>
+  <a href="../../glossary/" class="small">Open glossary</a>
+</div>
+<div class="toast" id="update-toast" hidden><span>Update ready.</span> <button type="button" id="update-reload">Reload</button></div>
+<script src="../../js/region.js" defer></script>
+<script src="../../js/store.js" defer></script>
+<script src="../../js/course.js" defer></script>
+<script src="../../js/app.js" defer></script>
+</body>
+</html>
