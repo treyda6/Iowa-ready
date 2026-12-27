@@ -1,0 +1,7 @@
+Third-party files in this folder:
+
+- maplibre-gl.js, maplibre-gl.css: MapLibre GL JS, BSD-3-Clause (see maplibre-gl.LICENSE.txt). https://maplibre.org
+- pmtiles.js: PMTiles JavaScript reader by Protomaps, BSD-3-Clause. https://github.com/protomaps/PMTiles
+- fonts/noto-regular/*.pbf: Noto Sans Regular glyphs from protomaps/basemaps-assets, SIL Open Font License 1.1. https://github.com/protomaps/basemaps-assets
+
+Map data (fetched at build time into maps/): © OpenStreetMap contributors, ODbL 1.0, via Protomaps basemap builds; county boundaries from the US Census Bureau (public domain).

@@ -1,0 +1,54 @@
+/* Clean black-on-white printing for topics and the essentials binder. */
+@page { margin: 16mm 14mm; }
+html, body { background: #fff !important; color: #000 !important; font: 11pt/1.45 Georgia, "Times New Roman", serif; padding: 0 !important; }
+* { color: #000 !important; background: transparent !important; box-shadow: none !important; text-shadow: none !important; }
+.topbar, .tabbar, .foot-links, .topic-actions, .crumbs, .screen-only, .popover, .toast, .skip, .searchbar, .net, #theme-toggle { display: none !important; }
+.ico, .phase h2::before, .section-title::after, .net::before { display: none !important; }
+.tag { border: 0.5pt solid #000; font: 7.5pt Helvetica, Arial, sans-serif; letter-spacing: .05em; text-transform: uppercase; padding: 0 3pt; }
+.meta { font: 8.5pt Helvetica, Arial, sans-serif; display: block; }
+.meta > * { margin-right: 6pt; display: inline-block; }
+.phase h2 { font: bold 9pt Helvetica, Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; border: 0 !important; }
+.phase input::before { display: none; }
+.phase { padding: 6pt 10pt; }
+.checklist .phase + .phase { border-top: 1px solid #000 !important; }
+.print-only { display: block !important; }
+span.print-only { display: inline !important; }
+.wrap { max-width: none; padding: 0; }
+h1 { font-size: 18pt; } h2 { font-size: 13pt; border-bottom: 1px solid #000 !important; page-break-after: avoid; }
+h1, h2, h3, .mono { font-family: Helvetica, Arial, sans-serif; }
+a { text-decoration: none; }
+.sources .url, .url { font-size: 8.5pt; word-break: break-all; }
+button.term { text-decoration: none; }
+.callout { border: 1px solid #000 !important; border-left: 4pt solid #000 !important; padding: 6pt 10pt; page-break-inside: avoid; }
+.checklist, .phase { border: 1px solid #000 !important; page-break-inside: avoid; }
+.phase input { -webkit-appearance: none; appearance: none; width: 11pt; height: 11pt; border: 1pt solid #000; margin-top: 2pt; }
+.phase input:checked + span { text-decoration: none; }
+.binder-cover { page-break-after: always; text-align: center; padding-top: 30vh; }
+.binder-cover h1 { font-size: 34pt; letter-spacing: -.01em; margin-top: 8pt; }
+.print-logo { width: 64pt; height: 64pt; fill: none; stroke: #000; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.print-logo rect { fill: #000; }
+.binder-toc { page-break-after: always; }
+.binder-page { page-break-before: always; border: 0; margin: 0; }
+.foot { border-top: 1px solid #000; margin-top: 12pt; font-size: 9pt; }
+.prose table, .prose th, .prose td { border: 1px solid #000 !important; }
+/* Printing only the family plan from the Tools page */
+body.printing-plan main > *:not(#plan-print-area), body.printing-plan .foot { display: none !important; }
+#plan-print-area table { border-collapse: collapse; width: 100%; margin-bottom: 8pt; }
+#plan-print-area th, #plan-print-area td { border: 1px solid #000; padding: 4pt 6pt; text-align: left; vertical-align: top; }
+#plan-print-area th { width: 30%; }
+/* Course chapters: show model answers, hide interactive bits, leave writing space */
+.course-answer[hidden] { display: block !important; }
+.why { display: none !important; }
+.scen-answer, .scen-buttons, .quiz-actions, .chapter-nav, [data-scen-score] { display: none !important; }
+.answer-lines { height: 9em; border-bottom: 1px solid #000; background: repeating-linear-gradient(transparent 0 1.7em, #999 1.7em calc(1.7em + 1px)) !important; margin-bottom: 8pt; }
+.scenario { border: 1px solid #000 !important; }
+fieldset.q { border: 1px solid #000 !important; page-break-inside: avoid; }
+.scen-ask, .rubric li { page-break-inside: avoid; }
+.model { border-top: 1px dashed #000 !important; }
+.answer-key { page-break-before: always; }
+label.choice input, .rubric input { -webkit-appearance: none; appearance: none; width: 10pt; height: 10pt; border: 1pt solid #000; }
+/* Printing one vehicle's glove-box card from My vehicles */
+body.printing-vehicle main > *:not(#veh-print-area), body.printing-vehicle .foot { display: none !important; }
+#veh-print-area table { border-collapse: collapse; width: 100%; margin-bottom: 8pt; }
+#veh-print-area th, #veh-print-area td { border: 1px solid #000; padding: 3pt 6pt; text-align: left; vertical-align: top; font-size: 10pt; }
+#veh-print-area th { width: 32%; }
